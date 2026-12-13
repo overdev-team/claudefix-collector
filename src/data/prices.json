@@ -3,7 +3,7 @@
     "google": {
       "currency": "AED",
       "range": "AED 79.99 - AED 999.88 per item",
-      "checkedAt": "2026-12-12T18:04:07.826Z",
+      "checkedAt": "2026-12-13T17:32:10.910Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=AE&hl=en"
     },
     "apple": {
@@ -25,7 +25,7 @@
           "displayPrice": "AED 499.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:07.586Z",
+      "checkedAt": "2026-12-13T17:32:10.655Z",
       "sourceUrl": "https://apps.apple.com/ae/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -49,7 +49,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:29.261Z",
+      "checkedAt": "2026-12-13T17:31:35.896Z",
       "sourceUrl": "https://apps.apple.com/ag/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -73,7 +73,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:28.409Z",
+      "checkedAt": "2026-12-13T17:31:34.939Z",
       "sourceUrl": "https://apps.apple.com/al/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -97,7 +97,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:29.319Z",
+      "checkedAt": "2026-12-13T17:31:35.970Z",
       "sourceUrl": "https://apps.apple.com/am/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -121,7 +121,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:28.663Z",
+      "checkedAt": "2026-12-13T17:31:35.114Z",
       "sourceUrl": "https://apps.apple.com/ao/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -145,13 +145,13 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:29.427Z",
+      "checkedAt": "2026-12-13T17:31:36.248Z",
       "sourceUrl": "https://apps.apple.com/ar/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "ARS",
       "range": "ARS 29,900.00 - ARS 373,750.00 per item",
-      "checkedAt": "2026-12-12T18:03:29.631Z",
+      "checkedAt": "2026-12-13T17:31:36.465Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=AR&hl=en"
     }
   },
@@ -159,7 +159,7 @@
     "google": {
       "currency": "EUR",
       "range": "€ 22,00 - € 275,00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:30.971Z",
+      "checkedAt": "2026-12-13T17:31:37.221Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=AT&hl=en"
     },
     "apple": {
@@ -181,7 +181,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:30.766Z",
+      "checkedAt": "2026-12-13T17:31:37.007Z",
       "sourceUrl": "https://apps.apple.com/at/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -205,13 +205,13 @@
           "displayPrice": "$199.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:30.419Z",
+      "checkedAt": "2026-12-13T17:31:36.204Z",
       "sourceUrl": "https://apps.apple.com/au/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "AUD",
       "range": "$33.99 - $424.88 per item",
-      "checkedAt": "2026-12-12T18:03:30.581Z",
+      "checkedAt": "2026-12-13T17:31:36.425Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=AU&hl=en"
     }
   },
@@ -235,13 +235,13 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:30.163Z",
+      "checkedAt": "2026-12-13T17:31:37.252Z",
       "sourceUrl": "https://apps.apple.com/az/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "AZN",
       "range": "AZN 34.00 - AZN 425.00 per item",
-      "checkedAt": "2026-12-12T18:03:30.376Z",
+      "checkedAt": "2026-12-13T17:31:37.444Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=AZ&hl=en"
     }
   },
@@ -265,7 +265,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:32.675Z",
+      "checkedAt": "2026-12-13T17:31:39.270Z",
       "sourceUrl": "https://apps.apple.com/ba/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -289,7 +289,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:31.186Z",
+      "checkedAt": "2026-12-13T17:31:37.955Z",
       "sourceUrl": "https://apps.apple.com/bb/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -297,7 +297,7 @@
     "google": {
       "currency": "BDT",
       "range": "BDT 2,700.00 - BDT 33,750.00 per item",
-      "checkedAt": "2026-12-12T18:03:31.347Z",
+      "checkedAt": "2026-12-13T17:31:38.059Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=BD&hl=en"
     }
   },
@@ -305,7 +305,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:32.284Z",
+      "checkedAt": "2026-12-13T17:31:38.552Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=BE&hl=en"
     },
     "apple": {
@@ -327,7 +327,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:32.079Z",
+      "checkedAt": "2026-12-13T17:31:38.357Z",
       "sourceUrl": "https://apps.apple.com/be/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -351,7 +351,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:33.977Z",
+      "checkedAt": "2026-12-13T17:31:40.646Z",
       "sourceUrl": "https://apps.apple.com/bf/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -359,7 +359,7 @@
     "google": {
       "currency": "EUR",
       "range": "€20.45 - €255.58 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:33.942Z",
+      "checkedAt": "2026-12-13T17:31:40.303Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=BG&hl=en"
     },
     "apple": {
@@ -381,7 +381,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:33.710Z",
+      "checkedAt": "2026-12-13T17:31:40.130Z",
       "sourceUrl": "https://apps.apple.com/bg/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -389,7 +389,7 @@
     "google": {
       "currency": "USD",
       "range": "$22.00 - $275.00 per item",
-      "checkedAt": "2026-12-12T18:03:31.277Z",
+      "checkedAt": "2026-12-13T17:31:37.484Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=BH&hl=en"
     },
     "apple": {
@@ -411,7 +411,7 @@
           "displayPrice": "$129.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:31.078Z",
+      "checkedAt": "2026-12-13T17:31:37.307Z",
       "sourceUrl": "https://apps.apple.com/bh/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -435,7 +435,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:32.013Z",
+      "checkedAt": "2026-12-13T17:31:38.887Z",
       "sourceUrl": "https://apps.apple.com/bj/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -459,7 +459,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:33.482Z",
+      "checkedAt": "2026-12-13T17:31:40.219Z",
       "sourceUrl": "https://apps.apple.com/bn/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -467,7 +467,7 @@
     "google": {
       "currency": "BOB",
       "range": "BOB 240.00 - BOB 2,975.00 per item",
-      "checkedAt": "2026-12-12T18:03:33.166Z",
+      "checkedAt": "2026-12-13T17:31:39.531Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=BO&hl=en"
     },
     "apple": {
@@ -489,7 +489,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:32.973Z",
+      "checkedAt": "2026-12-13T17:31:39.344Z",
       "sourceUrl": "https://apps.apple.com/bo/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -513,13 +513,13 @@
           "displayPrice": "R$ 799,90"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:32.833Z",
+      "checkedAt": "2026-12-13T17:31:39.871Z",
       "sourceUrl": "https://apps.apple.com/br/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "BRL",
       "range": "R$110.00 - R$1,375.00 per item",
-      "checkedAt": "2026-12-12T18:03:33.110Z",
+      "checkedAt": "2026-12-13T17:31:40.098Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=BR&hl=en"
     }
   },
@@ -543,7 +543,7 @@
           "displayPrice": "USD 129.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:30.272Z",
+      "checkedAt": "2026-12-13T17:31:37.181Z",
       "sourceUrl": "https://apps.apple.com/bs/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -567,7 +567,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:32.152Z",
+      "checkedAt": "2026-12-13T17:31:38.824Z",
       "sourceUrl": "https://apps.apple.com/bt/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -591,7 +591,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:33.008Z",
+      "checkedAt": "2026-12-13T17:31:39.730Z",
       "sourceUrl": "https://apps.apple.com/bw/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -615,7 +615,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:31.974Z",
+      "checkedAt": "2026-12-13T17:31:38.315Z",
       "sourceUrl": "https://apps.apple.com/bz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -639,13 +639,13 @@
           "displayPrice": "$179.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:34.884Z",
+      "checkedAt": "2026-12-13T17:31:41.741Z",
       "sourceUrl": "https://apps.apple.com/ca/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "CAD",
       "range": "$28.00 - $350.00 per item",
-      "checkedAt": "2026-12-12T18:03:35.094Z",
+      "checkedAt": "2026-12-13T17:31:41.889Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CA&hl=en"
     }
   },
@@ -669,7 +669,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:36.687Z",
+      "checkedAt": "2026-12-13T17:31:42.954Z",
       "sourceUrl": "https://apps.apple.com/cd/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -693,7 +693,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:36.749Z",
+      "checkedAt": "2026-12-13T17:31:43.454Z",
       "sourceUrl": "https://apps.apple.com/cg/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -701,7 +701,7 @@
     "google": {
       "currency": "CHF",
       "range": "CHF 20.00 - CHF 250.00 per item",
-      "checkedAt": "2026-12-12T18:04:04.675Z",
+      "checkedAt": "2026-12-13T17:32:08.589Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CH&hl=en"
     },
     "apple": {
@@ -723,7 +723,7 @@
           "displayPrice": "CHF 100.00"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:04.380Z",
+      "checkedAt": "2026-12-13T17:32:08.381Z",
       "sourceUrl": "https://apps.apple.com/ch/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -731,7 +731,7 @@
     "google": {
       "currency": "XOF",
       "range": "F CFA 12,281 - F CFA 153,512 per item",
-      "checkedAt": "2026-12-12T18:03:37.250Z",
+      "checkedAt": "2026-12-13T17:31:43.823Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CI&hl=en"
     },
     "apple": {
@@ -753,7 +753,7 @@
           "displayPrice": "149,99 $US"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:37.079Z",
+      "checkedAt": "2026-12-13T17:31:43.629Z",
       "sourceUrl": "https://apps.apple.com/ci/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -777,13 +777,13 @@
           "displayPrice": "$149.990"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:35.847Z",
+      "checkedAt": "2026-12-13T17:31:42.485Z",
       "sourceUrl": "https://apps.apple.com/cl/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "CLP",
       "range": "CLP 19,990 - CLP 249,875 per item",
-      "checkedAt": "2026-12-12T18:03:36.077Z",
+      "checkedAt": "2026-12-13T17:31:42.754Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CL&hl=en"
     }
   },
@@ -791,7 +791,7 @@
     "google": {
       "currency": "XAF",
       "range": "FCFA 13,490 - FCFA 169,900 per item",
-      "checkedAt": "2026-12-12T18:03:35.054Z",
+      "checkedAt": "2026-12-13T17:31:41.642Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CM&hl=en"
     },
     "apple": {
@@ -813,7 +813,7 @@
           "displayPrice": "149,99 $US"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:34.844Z",
+      "checkedAt": "2026-12-13T17:31:41.473Z",
       "sourceUrl": "https://apps.apple.com/cm/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -821,7 +821,7 @@
     "google": {
       "currency": "COP",
       "range": "COP 63,490 - COP 789,900 per item",
-      "checkedAt": "2026-12-12T18:03:36.133Z",
+      "checkedAt": "2026-12-13T17:31:42.878Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CO&hl=en"
     },
     "apple": {
@@ -843,7 +843,7 @@
           "displayPrice": "$ 599.900,00"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:35.891Z",
+      "checkedAt": "2026-12-13T17:31:42.647Z",
       "sourceUrl": "https://apps.apple.com/co/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -851,7 +851,7 @@
     "google": {
       "currency": "CRC",
       "range": "CRC 10,600.00 - CRC 132,500.00 per item",
-      "checkedAt": "2026-12-12T18:03:37.179Z",
+      "checkedAt": "2026-12-13T17:31:43.949Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CR&hl=en"
     },
     "apple": {
@@ -873,7 +873,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:36.986Z",
+      "checkedAt": "2026-12-13T17:31:43.745Z",
       "sourceUrl": "https://apps.apple.com/cr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -892,7 +892,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:34.609Z",
+      "checkedAt": "2026-12-13T17:31:40.916Z",
       "sourceUrl": "https://apps.apple.com/cv/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -900,7 +900,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:37.877Z",
+      "checkedAt": "2026-12-13T17:31:44.607Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CY&hl=en"
     },
     "apple": {
@@ -922,7 +922,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:37.686Z",
+      "checkedAt": "2026-12-13T17:31:44.429Z",
       "sourceUrl": "https://apps.apple.com/cy/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -930,7 +930,7 @@
     "google": {
       "currency": "CZK",
       "range": "499,00 CZK - 6 237,50 CZK if billed through Play",
-      "checkedAt": "2026-12-12T18:03:37.928Z",
+      "checkedAt": "2026-12-13T17:31:44.723Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CZ&hl=en"
     },
     "apple": {
@@ -952,7 +952,7 @@
           "displayPrice": "3 490,00 Kč"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:37.730Z",
+      "checkedAt": "2026-12-13T17:31:44.561Z",
       "sourceUrl": "https://apps.apple.com/cz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -976,13 +976,13 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:42.412Z",
+      "checkedAt": "2026-12-13T17:31:49.541Z",
       "sourceUrl": "https://apps.apple.com/de/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:42.608Z",
+      "checkedAt": "2026-12-13T17:31:49.790Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=DE&hl=en"
     }
   },
@@ -990,7 +990,7 @@
     "google": {
       "currency": "DKK",
       "range": "159,99 kr. - 1.990,00 kr. if billed through Play",
-      "checkedAt": "2026-12-12T18:03:38.283Z",
+      "checkedAt": "2026-12-13T17:31:45.024Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=DK&hl=en"
     },
     "apple": {
@@ -1012,7 +1012,7 @@
           "displayPrice": "999,00 kr"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:38.096Z",
+      "checkedAt": "2026-12-13T17:31:44.830Z",
       "sourceUrl": "https://apps.apple.com/dk/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1026,7 +1026,7 @@
           "displayPrice": "USD 20.00"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:38.481Z",
+      "checkedAt": "2026-12-13T17:31:45.368Z",
       "sourceUrl": "https://apps.apple.com/dm/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1050,7 +1050,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:38.838Z",
+      "checkedAt": "2026-12-13T17:31:45.575Z",
       "sourceUrl": "https://apps.apple.com/do/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1058,7 +1058,7 @@
     "google": {
       "currency": "DZD",
       "range": "DZD 2,675.00 - DZD 33,437.50 per item",
-      "checkedAt": "2026-12-12T18:03:28.881Z",
+      "checkedAt": "2026-12-13T17:31:35.369Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=DZ&hl=en"
     },
     "apple": {
@@ -1080,7 +1080,7 @@
           "displayPrice": "$124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:28.580Z",
+      "checkedAt": "2026-12-13T17:31:35.077Z",
       "sourceUrl": "https://apps.apple.com/dz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1088,7 +1088,7 @@
     "google": {
       "currency": "USD",
       "range": "$20.00 - $250.00 per item",
-      "checkedAt": "2026-12-12T18:03:39.184Z",
+      "checkedAt": "2026-12-13T17:31:46.356Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=EC&hl=en"
     },
     "apple": {
@@ -1110,7 +1110,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:38.935Z",
+      "checkedAt": "2026-12-13T17:31:46.063Z",
       "sourceUrl": "https://apps.apple.com/ec/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1118,7 +1118,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:39.892Z",
+      "checkedAt": "2026-12-13T17:31:47.179Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=EE&hl=en"
     },
     "apple": {
@@ -1140,7 +1140,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:39.702Z",
+      "checkedAt": "2026-12-13T17:31:47.025Z",
       "sourceUrl": "https://apps.apple.com/ee/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1148,7 +1148,7 @@
     "google": {
       "currency": "EGP",
       "range": "EGP 1,099.99 - EGP 13,749.88 per item",
-      "checkedAt": "2026-12-12T18:03:39.146Z",
+      "checkedAt": "2026-12-13T17:31:46.187Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=EG&hl=en"
     },
     "apple": {
@@ -1170,7 +1170,7 @@
           "displayPrice": "EGP 6,999.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:38.971Z",
+      "checkedAt": "2026-12-13T17:31:45.986Z",
       "sourceUrl": "https://apps.apple.com/eg/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1178,7 +1178,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:04:03.796Z",
+      "checkedAt": "2026-12-13T17:32:07.667Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=ES&hl=en"
     },
     "apple": {
@@ -1200,7 +1200,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:03.598Z",
+      "checkedAt": "2026-12-13T17:32:07.468Z",
       "sourceUrl": "https://apps.apple.com/es/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1208,7 +1208,7 @@
     "google": {
       "currency": "ETB",
       "range": "ETB 3,200.00 - ETB 40,300.00 per item",
-      "checkedAt": "2026-12-12T18:03:40.937Z",
+      "checkedAt": "2026-12-13T17:31:47.905Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=ET&hl=en"
     }
   },
@@ -1216,7 +1216,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:41.252Z",
+      "checkedAt": "2026-12-13T17:31:48.259Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=FI&hl=en"
     },
     "apple": {
@@ -1238,7 +1238,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:41.076Z",
+      "checkedAt": "2026-12-13T17:31:48.062Z",
       "sourceUrl": "https://apps.apple.com/fi/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1262,7 +1262,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:40.640Z",
+      "checkedAt": "2026-12-13T17:31:47.831Z",
       "sourceUrl": "https://apps.apple.com/fj/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1270,7 +1270,7 @@
     "google": {
       "currency": "USD",
       "range": "US$20.00 - US$250.00 per item",
-      "checkedAt": "2026-12-12T18:03:51.931Z",
+      "checkedAt": "2026-12-13T17:31:58.847Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=FM&hl=en"
     },
     "apple": {
@@ -1282,7 +1282,7 @@
           "displayPrice": "USD 20.00"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:51.742Z",
+      "checkedAt": "2026-12-13T17:31:58.600Z",
       "sourceUrl": "https://apps.apple.com/fm/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1290,7 +1290,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:41.534Z",
+      "checkedAt": "2026-12-13T17:31:48.616Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=FR&hl=en"
     },
     "apple": {
@@ -1312,7 +1312,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:41.351Z",
+      "checkedAt": "2026-12-13T17:31:48.435Z",
       "sourceUrl": "https://apps.apple.com/fr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1336,7 +1336,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:41.425Z",
+      "checkedAt": "2026-12-13T17:31:48.699Z",
       "sourceUrl": "https://apps.apple.com/ga/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1360,13 +1360,13 @@
           "displayPrice": "£119.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:08.280Z",
+      "checkedAt": "2026-12-13T17:32:11.060Z",
       "sourceUrl": "https://apps.apple.com/gb/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "GBP",
       "range": "£18.00 - £225.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:04:08.487Z",
+      "checkedAt": "2026-12-13T17:32:11.272Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=GB&hl=en"
     }
   },
@@ -1390,7 +1390,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:42.570Z",
+      "checkedAt": "2026-12-13T17:31:49.926Z",
       "sourceUrl": "https://apps.apple.com/gd/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1398,7 +1398,7 @@
     "google": {
       "currency": "GEL",
       "range": "69,00 ₾ - 862,50 ₾ per item",
-      "checkedAt": "2026-12-12T18:03:41.953Z",
+      "checkedAt": "2026-12-13T17:31:49.166Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=GE&hl=en"
     },
     "apple": {
@@ -1420,7 +1420,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:41.747Z",
+      "checkedAt": "2026-12-13T17:31:48.926Z",
       "sourceUrl": "https://apps.apple.com/ge/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1428,7 +1428,7 @@
     "google": {
       "currency": "GHS",
       "range": "GH₵254.99 - GH₵3,190.00 per item",
-      "checkedAt": "2026-12-12T18:03:42.493Z",
+      "checkedAt": "2026-12-13T17:31:49.887Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=GH&hl=en"
     },
     "apple": {
@@ -1450,7 +1450,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:42.268Z",
+      "checkedAt": "2026-12-13T17:31:49.699Z",
       "sourceUrl": "https://apps.apple.com/gh/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1474,7 +1474,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:41.477Z",
+      "checkedAt": "2026-12-13T17:31:48.790Z",
       "sourceUrl": "https://apps.apple.com/gm/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1482,7 +1482,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:42.310Z",
+      "checkedAt": "2026-12-13T17:31:49.751Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=GR&hl=en"
     },
     "apple": {
@@ -1504,7 +1504,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:42.125Z",
+      "checkedAt": "2026-12-13T17:31:49.574Z",
       "sourceUrl": "https://apps.apple.com/gr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1528,7 +1528,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:43.081Z",
+      "checkedAt": "2026-12-13T17:31:50.489Z",
       "sourceUrl": "https://apps.apple.com/gt/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1542,7 +1542,7 @@
           "displayPrice": "USD 20.00"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:43.200Z",
+      "checkedAt": "2026-12-13T17:31:50.808Z",
       "sourceUrl": "https://apps.apple.com/gw/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1566,7 +1566,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:43.379Z",
+      "checkedAt": "2026-12-13T17:31:50.845Z",
       "sourceUrl": "https://apps.apple.com/gy/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1590,7 +1590,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:44.073Z",
+      "checkedAt": "2026-12-13T17:31:51.527Z",
       "sourceUrl": "https://apps.apple.com/hn/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1598,7 +1598,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:37.581Z",
+      "checkedAt": "2026-12-13T17:31:43.902Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=HR&hl=en"
     },
     "apple": {
@@ -1620,7 +1620,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:37.375Z",
+      "checkedAt": "2026-12-13T17:31:43.739Z",
       "sourceUrl": "https://apps.apple.com/hr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1628,7 +1628,7 @@
     "google": {
       "currency": "HUF",
       "range": "7 990 HUF - 99 900 HUF if billed through Play",
-      "checkedAt": "2026-12-12T18:03:44.197Z",
+      "checkedAt": "2026-12-13T17:31:51.827Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=HU&hl=en"
     },
     "apple": {
@@ -1650,7 +1650,7 @@
           "displayPrice": "HUF59,990.00"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:43.970Z",
+      "checkedAt": "2026-12-13T17:31:51.640Z",
       "sourceUrl": "https://apps.apple.com/hu/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1658,7 +1658,7 @@
     "google": {
       "currency": "IDR",
       "range": "Rp 349.000 - Rp 4.362.500 per item",
-      "checkedAt": "2026-12-12T18:03:45.308Z",
+      "checkedAt": "2026-12-13T17:31:52.784Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=ID&hl=en"
     },
     "apple": {
@@ -1680,7 +1680,7 @@
           "displayPrice": "Rp 1,999juta"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:45.093Z",
+      "checkedAt": "2026-12-13T17:31:52.565Z",
       "sourceUrl": "https://apps.apple.com/id/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1688,7 +1688,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:45.502Z",
+      "checkedAt": "2026-12-13T17:31:53.133Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=IE&hl=en"
     },
     "apple": {
@@ -1710,7 +1710,7 @@
           "displayPrice": "€149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:45.270Z",
+      "checkedAt": "2026-12-13T17:31:52.958Z",
       "sourceUrl": "https://apps.apple.com/ie/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1718,7 +1718,7 @@
     "google": {
       "currency": "ILS",
       "range": "₪59.99 - ₪744.99 per item",
-      "checkedAt": "2026-12-12T18:03:46.108Z",
+      "checkedAt": "2026-12-13T17:31:53.047Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=IL&hl=en"
     },
     "apple": {
@@ -1740,7 +1740,7 @@
           "displayPrice": "₪449.90"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:45.829Z",
+      "checkedAt": "2026-12-13T17:31:52.828Z",
       "sourceUrl": "https://apps.apple.com/il/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1764,13 +1764,13 @@
           "displayPrice": "₹ 12,900"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:44.869Z",
+      "checkedAt": "2026-12-13T17:31:52.314Z",
       "sourceUrl": "https://apps.apple.com/in/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "INR",
       "range": "₹1,999.00 - ₹24,987.50 per item",
-      "checkedAt": "2026-12-12T18:03:45.056Z",
+      "checkedAt": "2026-12-13T17:31:52.494Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=IN&hl=en"
     }
   },
@@ -1778,7 +1778,7 @@
     "google": {
       "currency": "IQD",
       "range": "IQD 26,200 - IQD 327,500 per item",
-      "checkedAt": "2026-12-12T18:03:44.994Z",
+      "checkedAt": "2026-12-13T17:31:52.866Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=IQ&hl=en"
     },
     "apple": {
@@ -1800,7 +1800,7 @@
           "displayPrice": "$124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:44.813Z",
+      "checkedAt": "2026-12-13T17:31:52.602Z",
       "sourceUrl": "https://apps.apple.com/iq/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1824,7 +1824,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:44.347Z",
+      "checkedAt": "2026-12-13T17:31:51.916Z",
       "sourceUrl": "https://apps.apple.com/is/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1832,7 +1832,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:46.190Z",
+      "checkedAt": "2026-12-13T17:31:53.948Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=IT&hl=en"
     },
     "apple": {
@@ -1854,7 +1854,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:45.996Z",
+      "checkedAt": "2026-12-13T17:31:53.698Z",
       "sourceUrl": "https://apps.apple.com/it/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1878,7 +1878,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:45.872Z",
+      "checkedAt": "2026-12-13T17:31:53.632Z",
       "sourceUrl": "https://apps.apple.com/jm/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1886,7 +1886,7 @@
     "google": {
       "currency": "JOD",
       "range": "JOD 14.150 - JOD 176.880 per item",
-      "checkedAt": "2026-12-12T18:03:46.863Z",
+      "checkedAt": "2026-12-13T17:31:54.088Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=JO&hl=en"
     }
   },
@@ -1910,13 +1910,13 @@
           "displayPrice": "¥20,000"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:45.949Z",
+      "checkedAt": "2026-12-13T17:31:53.572Z",
       "sourceUrl": "https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "JPY",
       "range": "¥3,400 - ¥42,500 per item",
-      "checkedAt": "2026-12-12T18:03:46.231Z",
+      "checkedAt": "2026-12-13T17:31:53.781Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=JP&hl=en"
     }
   },
@@ -1924,7 +1924,7 @@
     "google": {
       "currency": "KES",
       "range": "Ksh 3,000.00 - Ksh 37,500.00 per item",
-      "checkedAt": "2026-12-12T18:03:47.219Z",
+      "checkedAt": "2026-12-13T17:31:55.064Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=KE&hl=en"
     },
     "apple": {
@@ -1946,7 +1946,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:47.032Z",
+      "checkedAt": "2026-12-13T17:31:54.769Z",
       "sourceUrl": "https://apps.apple.com/ke/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1970,7 +1970,7 @@
           "displayPrice": "USD 129.99"
         }
       ],
-      "checkedAt": "2026-12-11T19:25:58.987Z",
+      "checkedAt": "2026-12-13T17:31:54.904Z",
       "sourceUrl": "https://apps.apple.com/kg/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1978,7 +1978,7 @@
     "google": {
       "currency": "USD",
       "range": "$22.00 - $275.00 per item",
-      "checkedAt": "2026-12-12T18:03:35.150Z",
+      "checkedAt": "2026-12-13T17:31:41.328Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=KH&hl=en"
     },
     "apple": {
@@ -2000,7 +2000,7 @@
           "displayPrice": "USD 129.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:34.934Z",
+      "checkedAt": "2026-12-13T17:31:41.162Z",
       "sourceUrl": "https://apps.apple.com/kh/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2024,7 +2024,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:59.198Z",
+      "checkedAt": "2026-12-13T17:32:04.462Z",
       "sourceUrl": "https://apps.apple.com/kn/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2048,13 +2048,13 @@
           "displayPrice": "￦199,000"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:02.361Z",
+      "checkedAt": "2026-12-13T17:32:06.904Z",
       "sourceUrl": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "KRW",
       "range": "₩30,000 - ₩375,000 per item",
-      "checkedAt": "2026-12-12T18:04:02.548Z",
+      "checkedAt": "2026-12-13T17:32:07.094Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=KR&hl=en"
     }
   },
@@ -2062,7 +2062,7 @@
     "google": {
       "currency": "USD",
       "range": "$20.00 - $250.00 per item",
-      "checkedAt": "2026-12-12T18:03:47.703Z",
+      "checkedAt": "2026-12-13T17:31:55.024Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=KW&hl=en"
     },
     "apple": {
@@ -2084,7 +2084,7 @@
           "displayPrice": "$124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:47.479Z",
+      "checkedAt": "2026-12-13T17:31:54.838Z",
       "sourceUrl": "https://apps.apple.com/kw/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2092,7 +2092,7 @@
     "google": {
       "currency": "KZT",
       "range": "KZT 9,990.00 - KZT 124,875.00 per item",
-      "checkedAt": "2026-12-12T18:03:46.918Z",
+      "checkedAt": "2026-12-13T17:31:54.545Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=KZ&hl=en"
     },
     "apple": {
@@ -2114,7 +2114,7 @@
           "displayPrice": "69,990.00₸"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:46.721Z",
+      "checkedAt": "2026-12-13T17:31:54.367Z",
       "sourceUrl": "https://apps.apple.com/kz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2138,7 +2138,7 @@
           "displayPrice": "USD 129.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:47.660Z",
+      "checkedAt": "2026-12-13T17:31:55.656Z",
       "sourceUrl": "https://apps.apple.com/la/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2162,7 +2162,7 @@
           "displayPrice": "$124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:48.247Z",
+      "checkedAt": "2026-12-13T17:31:55.601Z",
       "sourceUrl": "https://apps.apple.com/lb/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2181,7 +2181,7 @@
           "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:59.164Z",
+      "checkedAt": "2026-12-13T17:32:04.429Z",
       "sourceUrl": "https://apps.apple.com/lc/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2189,7 +2189,7 @@
     "google": {
       "currency": "CHF",
       "range": "CHF 19.00 - CHF 237.50 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:49.260Z",
+      "checkedAt": "2026-12-13T17:31:56.461Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=LI&hl=en"
     }
   },
@@ -2197,7 +2197,7 @@
     "google": {
       "currency": "LKR",
       "range": "LKR 6,075.00 - LKR 75,937.50 per item",
-      "checkedAt": "2026-12-12T18:04:03.502Z",
+      "checkedAt": "2026-12-13T17:32:07.806Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=LK&hl=en"
     },
     "apple": {
@@ -2219,7 +2219,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:03.273Z",
+      "checkedAt": "2026-12-13T17:32:07.566Z",
       "sourceUrl": "https://apps.apple.com/lk/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2243,7 +2243,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:48.541Z",
+      "checkedAt": "2026-12-13T17:31:56.059Z",
       "sourceUrl": "https://apps.apple.com/lr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2251,7 +2251,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:49.297Z",
+      "checkedAt": "2026-12-13T17:31:56.772Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=LT&hl=en"
     },
     "apple": {
@@ -2273,7 +2273,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:49.077Z",
+      "checkedAt": "2026-12-13T17:31:56.607Z",
       "sourceUrl": "https://apps.apple.com/lt/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2281,7 +2281,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:49.796Z",
+      "checkedAt": "2026-12-13T17:31:57.479Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=LU&hl=en"
     },
     "apple": {
@@ -2303,7 +2303,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:49.635Z",
+      "checkedAt": "2026-12-13T17:31:57.171Z",
       "sourceUrl": "https://apps.apple.com/lu/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2311,7 +2311,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:47.993Z",
+      "checkedAt": "2026-12-13T17:31:55.564Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=LV&hl=en"
     },
     "apple": {
@@ -2333,7 +2333,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:47.793Z",
+      "checkedAt": "2026-12-13T17:31:55.384Z",
       "sourceUrl": "https://apps.apple.com/lv/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2357,7 +2357,7 @@
           "displayPrice": "$124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:48.808Z",
+      "checkedAt": "2026-12-13T17:31:56.326Z",
       "sourceUrl": "https://apps.apple.com/ly/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2365,7 +2365,7 @@
     "google": {
       "currency": "MAD",
       "range": "MAD 234.99 - MAD 2,937.38 per item",
-      "checkedAt": "2026-12-12T18:03:53.426Z",
+      "checkedAt": "2026-12-13T17:31:59.654Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=MA&hl=en"
     },
     "apple": {
@@ -2387,7 +2387,7 @@
           "displayPrice": "$124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:53.231Z",
+      "checkedAt": "2026-12-13T17:31:59.428Z",
       "sourceUrl": "https://apps.apple.com/ma/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2395,7 +2395,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:52.545Z",
+      "checkedAt": "2026-12-13T17:31:59.208Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=MC&hl=en"
     }
   },
@@ -2419,7 +2419,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:52.018Z",
+      "checkedAt": "2026-12-13T17:31:58.779Z",
       "sourceUrl": "https://apps.apple.com/md/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2443,7 +2443,7 @@
           "displayPrice": "119,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:52.670Z",
+      "checkedAt": "2026-12-13T17:31:59.170Z",
       "sourceUrl": "https://apps.apple.com/me/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2467,7 +2467,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:49.680Z",
+      "checkedAt": "2026-12-13T17:31:56.937Z",
       "sourceUrl": "https://apps.apple.com/mg/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2491,7 +2491,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:55.239Z",
+      "checkedAt": "2026-12-13T17:32:01.268Z",
       "sourceUrl": "https://apps.apple.com/mk/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2515,7 +2515,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:50.539Z",
+      "checkedAt": "2026-12-13T17:31:57.682Z",
       "sourceUrl": "https://apps.apple.com/ml/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2523,7 +2523,7 @@
     "google": {
       "currency": "MNT",
       "range": "MNT 65,842.00 - MNT 978,725.00 per item",
-      "checkedAt": "2026-12-12T18:03:52.946Z",
+      "checkedAt": "2026-12-13T17:31:59.562Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=MN&hl=en"
     },
     "apple": {
@@ -2545,7 +2545,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:52.706Z",
+      "checkedAt": "2026-12-13T17:31:59.263Z",
       "sourceUrl": "https://apps.apple.com/mn/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2569,7 +2569,7 @@
           "displayPrice": "$124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:51.342Z",
+      "checkedAt": "2026-12-13T17:31:58.221Z",
       "sourceUrl": "https://apps.apple.com/mr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2593,7 +2593,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:50.777Z",
+      "checkedAt": "2026-12-13T17:31:57.810Z",
       "sourceUrl": "https://apps.apple.com/mt/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2617,7 +2617,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:51.621Z",
+      "checkedAt": "2026-12-13T17:31:58.417Z",
       "sourceUrl": "https://apps.apple.com/mu/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2641,7 +2641,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:50.662Z",
+      "checkedAt": "2026-12-13T17:31:57.596Z",
       "sourceUrl": "https://apps.apple.com/mv/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2660,7 +2660,7 @@
           "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:49.930Z",
+      "checkedAt": "2026-12-13T17:31:57.013Z",
       "sourceUrl": "https://apps.apple.com/mw/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2668,7 +2668,7 @@
     "google": {
       "currency": "MXN",
       "range": "MX$399.00 - MX$4,987.50 per item",
-      "checkedAt": "2026-12-12T18:03:52.790Z",
+      "checkedAt": "2026-12-13T17:31:58.752Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=MX&hl=en"
     },
     "apple": {
@@ -2690,7 +2690,7 @@
           "displayPrice": "$2,499.00"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:52.594Z",
+      "checkedAt": "2026-12-13T17:31:58.550Z",
       "sourceUrl": "https://apps.apple.com/mx/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2698,7 +2698,7 @@
     "google": {
       "currency": "MYR",
       "range": "RM 99.90 - RM 1,248.75 per item",
-      "checkedAt": "2026-12-12T18:03:50.251Z",
+      "checkedAt": "2026-12-13T17:31:57.542Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=MY&hl=en"
     },
     "apple": {
@@ -2720,7 +2720,7 @@
           "displayPrice": "RM599.90"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:50.060Z",
+      "checkedAt": "2026-12-13T17:31:57.342Z",
       "sourceUrl": "https://apps.apple.com/my/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2744,7 +2744,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:53.371Z",
+      "checkedAt": "2026-12-13T17:31:59.720Z",
       "sourceUrl": "https://apps.apple.com/mz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2768,7 +2768,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:53.637Z",
+      "checkedAt": "2026-12-13T17:31:59.917Z",
       "sourceUrl": "https://apps.apple.com/na/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2792,7 +2792,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:55.168Z",
+      "checkedAt": "2026-12-13T17:32:00.793Z",
       "sourceUrl": "https://apps.apple.com/ne/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2800,7 +2800,7 @@
     "google": {
       "currency": "NGN",
       "range": "₦33,500.00 - ₦418,750.00 per item",
-      "checkedAt": "2026-12-12T18:03:55.599Z",
+      "checkedAt": "2026-12-13T17:32:01.398Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=NG&hl=en"
     },
     "apple": {
@@ -2822,7 +2822,7 @@
           "displayPrice": "₦ 199,900.00"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:55.375Z",
+      "checkedAt": "2026-12-13T17:32:01.186Z",
       "sourceUrl": "https://apps.apple.com/ng/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2846,7 +2846,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:54.577Z",
+      "checkedAt": "2026-12-13T17:32:00.958Z",
       "sourceUrl": "https://apps.apple.com/ni/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2854,7 +2854,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:54.713Z",
+      "checkedAt": "2026-12-13T17:32:00.736Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=NL&hl=en"
     },
     "apple": {
@@ -2876,7 +2876,7 @@
           "displayPrice": "€ 149,99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:54.436Z",
+      "checkedAt": "2026-12-13T17:32:00.543Z",
       "sourceUrl": "https://apps.apple.com/nl/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2884,7 +2884,7 @@
     "google": {
       "currency": "NOK",
       "range": "249,00 kr - 3 112,50 kr if billed through Play",
-      "checkedAt": "2026-12-12T18:03:55.900Z",
+      "checkedAt": "2026-12-13T17:32:01.799Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=NO&hl=en"
     },
     "apple": {
@@ -2906,7 +2906,7 @@
           "displayPrice": "1.490,00 kr"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:55.723Z",
+      "checkedAt": "2026-12-13T17:32:01.622Z",
       "sourceUrl": "https://apps.apple.com/no/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2930,7 +2930,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:54.129Z",
+      "checkedAt": "2026-12-13T17:32:00.134Z",
       "sourceUrl": "https://apps.apple.com/np/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2954,7 +2954,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:53.583Z",
+      "checkedAt": "2026-12-13T17:32:00.030Z",
       "sourceUrl": "https://apps.apple.com/nr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2962,7 +2962,7 @@
     "google": {
       "currency": "NZD",
       "range": "$40.00 - $500.00 per item",
-      "checkedAt": "2026-12-12T18:03:54.672Z",
+      "checkedAt": "2026-12-13T17:32:00.854Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=NZ&hl=en"
     },
     "apple": {
@@ -2984,7 +2984,7 @@
           "displayPrice": "$229.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:54.479Z",
+      "checkedAt": "2026-12-13T17:32:00.651Z",
       "sourceUrl": "https://apps.apple.com/nz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2992,7 +2992,7 @@
     "google": {
       "currency": "USD",
       "range": "$20.00 - $250.00 per item",
-      "checkedAt": "2026-12-12T18:03:56.178Z",
+      "checkedAt": "2026-12-13T17:32:01.892Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=OM&hl=en"
     },
     "apple": {
@@ -3014,7 +3014,7 @@
           "displayPrice": "$124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:55.978Z",
+      "checkedAt": "2026-12-13T17:32:01.678Z",
       "sourceUrl": "https://apps.apple.com/om/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3022,7 +3022,7 @@
     "google": {
       "currency": "USD",
       "range": "$20.00 - $250.00 per item",
-      "checkedAt": "2026-12-12T18:03:57.265Z",
+      "checkedAt": "2026-12-13T17:32:02.663Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=PA&hl=en"
     },
     "apple": {
@@ -3044,7 +3044,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:57.065Z",
+      "checkedAt": "2026-12-13T17:32:02.482Z",
       "sourceUrl": "https://apps.apple.com/pa/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3052,7 +3052,7 @@
     "google": {
       "currency": "PEN",
       "range": "PEN 79.90 - PEN 998.75 per item",
-      "checkedAt": "2026-12-12T18:03:57.652Z",
+      "checkedAt": "2026-12-13T17:32:03.245Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=PE&hl=en"
     },
     "apple": {
@@ -3074,7 +3074,7 @@
           "displayPrice": "S/ 599.90"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:57.463Z",
+      "checkedAt": "2026-12-13T17:32:02.988Z",
       "sourceUrl": "https://apps.apple.com/pe/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3098,7 +3098,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:56.976Z",
+      "checkedAt": "2026-12-13T17:32:02.539Z",
       "sourceUrl": "https://apps.apple.com/pg/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3106,7 +3106,7 @@
     "google": {
       "currency": "PHP",
       "range": "₱1,300.00 - ₱16,250.00 per item",
-      "checkedAt": "2026-12-12T18:03:58.025Z",
+      "checkedAt": "2026-12-13T17:32:03.417Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=PH&hl=en"
     },
     "apple": {
@@ -3128,7 +3128,7 @@
           "displayPrice": "₱ 7,990.00"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:57.826Z",
+      "checkedAt": "2026-12-13T17:32:03.207Z",
       "sourceUrl": "https://apps.apple.com/ph/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3136,7 +3136,7 @@
     "google": {
       "currency": "PKR",
       "range": "Rs 4,900.00 - Rs 61,250.00 per item",
-      "checkedAt": "2026-12-12T18:03:56.301Z",
+      "checkedAt": "2026-12-13T17:32:02.114Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=PK&hl=en"
     },
     "apple": {
@@ -3158,7 +3158,7 @@
           "displayPrice": "Rs 34,900.00"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:56.099Z",
+      "checkedAt": "2026-12-13T17:32:01.947Z",
       "sourceUrl": "https://apps.apple.com/pk/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3166,7 +3166,7 @@
     "google": {
       "currency": "PLN",
       "range": "89,99 PLN - 1.140,00 PLN if billed through Play",
-      "checkedAt": "2026-12-12T18:03:58.537Z",
+      "checkedAt": "2026-12-13T17:32:03.564Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=PL&hl=en"
     },
     "apple": {
@@ -3188,7 +3188,7 @@
           "displayPrice": "599,99 zł"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:58.328Z",
+      "checkedAt": "2026-12-13T17:32:03.354Z",
       "sourceUrl": "https://apps.apple.com/pl/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3196,7 +3196,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:03:58.398Z",
+      "checkedAt": "2026-12-13T17:32:03.973Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=PT&hl=en"
     },
     "apple": {
@@ -3218,7 +3218,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:58.225Z",
+      "checkedAt": "2026-12-13T17:32:03.625Z",
       "sourceUrl": "https://apps.apple.com/pt/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3242,7 +3242,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:56.253Z",
+      "checkedAt": "2026-12-13T17:32:02.019Z",
       "sourceUrl": "https://apps.apple.com/pw/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3250,7 +3250,7 @@
     "google": {
       "currency": "PYG",
       "range": "PYG 150,000 - PYG 1,875,000 per item",
-      "checkedAt": "2026-12-12T18:03:57.358Z",
+      "checkedAt": "2026-12-13T17:32:03.016Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=PY&hl=en"
     },
     "apple": {
@@ -3272,7 +3272,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:57.149Z",
+      "checkedAt": "2026-12-13T17:32:02.777Z",
       "sourceUrl": "https://apps.apple.com/py/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3280,7 +3280,7 @@
     "google": {
       "currency": "QAR",
       "range": "QAR 69.99 - QAR 874.88 per item",
-      "checkedAt": "2026-12-12T18:03:58.285Z",
+      "checkedAt": "2026-12-13T17:32:03.894Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=QA&hl=en"
     },
     "apple": {
@@ -3302,7 +3302,7 @@
           "displayPrice": "QAR 499.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:58.081Z",
+      "checkedAt": "2026-12-13T17:32:03.724Z",
       "sourceUrl": "https://apps.apple.com/qa/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3310,7 +3310,7 @@
     "google": {
       "currency": "RON",
       "range": "99,99 RON - 1.249,88 RON if billed through Play",
-      "checkedAt": "2026-12-12T18:03:58.761Z",
+      "checkedAt": "2026-12-13T17:32:03.935Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=RO&hl=en"
     },
     "apple": {
@@ -3332,7 +3332,7 @@
           "displayPrice": "699,99 lei"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:58.568Z",
+      "checkedAt": "2026-12-13T17:32:03.755Z",
       "sourceUrl": "https://apps.apple.com/ro/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3340,7 +3340,7 @@
     "google": {
       "currency": "RSD",
       "range": "RSD 2,599.00 - RSD 32,487.50 per item",
-      "checkedAt": "2026-12-12T18:04:00.798Z",
+      "checkedAt": "2026-12-13T17:32:05.708Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=RS&hl=en"
     },
     "apple": {
@@ -3362,7 +3362,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:00.592Z",
+      "checkedAt": "2026-12-13T17:32:05.515Z",
       "sourceUrl": "https://apps.apple.com/rs/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3386,7 +3386,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:58.888Z",
+      "checkedAt": "2026-12-13T17:32:04.026Z",
       "sourceUrl": "https://apps.apple.com/rw/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3394,7 +3394,7 @@
     "google": {
       "currency": "SAR",
       "range": "SAR 89.99 - SAR 1,124.88 per item",
-      "checkedAt": "2026-12-12T18:04:00.512Z",
+      "checkedAt": "2026-12-13T17:32:05.374Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SA&hl=en"
     },
     "apple": {
@@ -3416,7 +3416,7 @@
           "displayPrice": "SAR 499.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:00.324Z",
+      "checkedAt": "2026-12-13T17:32:05.191Z",
       "sourceUrl": "https://apps.apple.com/sa/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3440,7 +3440,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:02.861Z",
+      "checkedAt": "2026-12-13T17:32:06.669Z",
       "sourceUrl": "https://apps.apple.com/sb/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3464,7 +3464,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:00.844Z",
+      "checkedAt": "2026-12-13T17:32:05.828Z",
       "sourceUrl": "https://apps.apple.com/sc/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3472,7 +3472,7 @@
     "google": {
       "currency": "SEK",
       "range": "249,00 kr - 3 112,50 kr if billed through Play",
-      "checkedAt": "2026-12-12T18:04:04.637Z",
+      "checkedAt": "2026-12-13T17:32:08.629Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SE&hl=en"
     },
     "apple": {
@@ -3494,7 +3494,7 @@
           "displayPrice": "1 495,00 kr"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:04.422Z",
+      "checkedAt": "2026-12-13T17:32:08.422Z",
       "sourceUrl": "https://apps.apple.com/se/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3518,13 +3518,13 @@
           "displayPrice": "S$ 179.98"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:01.431Z",
+      "checkedAt": "2026-12-13T17:32:06.139Z",
       "sourceUrl": "https://apps.apple.com/sg/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "SGD",
       "range": "$29.98 - $374.75 per item",
-      "checkedAt": "2026-12-12T18:04:01.638Z",
+      "checkedAt": "2026-12-13T17:32:06.323Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SG&hl=en"
     }
   },
@@ -3532,7 +3532,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:04:01.890Z",
+      "checkedAt": "2026-12-13T17:32:06.555Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SI&hl=en"
     },
     "apple": {
@@ -3554,7 +3554,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:01.685Z",
+      "checkedAt": "2026-12-13T17:32:06.373Z",
       "sourceUrl": "https://apps.apple.com/si/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3562,7 +3562,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-12T18:04:01.723Z",
+      "checkedAt": "2026-12-13T17:32:06.232Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SK&hl=en"
     },
     "apple": {
@@ -3584,7 +3584,7 @@
           "displayPrice": "149,99 €"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:01.517Z",
+      "checkedAt": "2026-12-13T17:32:06.044Z",
       "sourceUrl": "https://apps.apple.com/sk/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3608,7 +3608,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:01.172Z",
+      "checkedAt": "2026-12-13T17:32:05.878Z",
       "sourceUrl": "https://apps.apple.com/sl/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3616,7 +3616,7 @@
     "google": {
       "currency": "EUR",
       "range": "€18.99 - €237.38 if billed through Play",
-      "checkedAt": "2026-12-12T18:04:00.106Z",
+      "checkedAt": "2026-12-13T17:32:05.104Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SM&hl=en"
     }
   },
@@ -3624,7 +3624,7 @@
     "google": {
       "currency": "XOF",
       "range": "F CFA 12,281 - F CFA 153,512 per item",
-      "checkedAt": "2026-12-12T18:04:01.106Z",
+      "checkedAt": "2026-12-13T17:32:05.485Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SN&hl=en"
     },
     "apple": {
@@ -3646,7 +3646,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:00.909Z",
+      "checkedAt": "2026-12-13T17:32:05.303Z",
       "sourceUrl": "https://apps.apple.com/sn/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3665,7 +3665,7 @@
           "displayPrice": "USD 129.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:03.724Z",
+      "checkedAt": "2026-12-13T17:32:07.732Z",
       "sourceUrl": "https://apps.apple.com/sr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3697,7 +3697,7 @@
     "google": {
       "currency": "USD",
       "range": "$20.00 - $250.00 per item",
-      "checkedAt": "2026-12-12T18:03:39.643Z",
+      "checkedAt": "2026-12-13T17:31:46.897Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SV&hl=en"
     },
     "apple": {
@@ -3719,7 +3719,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:39.411Z",
+      "checkedAt": "2026-12-13T17:31:46.715Z",
       "sourceUrl": "https://apps.apple.com/sv/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3743,7 +3743,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:40.325Z",
+      "checkedAt": "2026-12-13T17:31:47.351Z",
       "sourceUrl": "https://apps.apple.com/sz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3767,7 +3767,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:36.295Z",
+      "checkedAt": "2026-12-13T17:31:42.128Z",
       "sourceUrl": "https://apps.apple.com/td/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3791,13 +3791,13 @@
           "displayPrice": "฿4,990.00"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:05.391Z",
+      "checkedAt": "2026-12-13T17:32:09.173Z",
       "sourceUrl": "https://apps.apple.com/th/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "THB",
       "range": "THB 799.00 - THB 9,987.50 per item",
-      "checkedAt": "2026-12-12T18:04:05.604Z",
+      "checkedAt": "2026-12-13T17:32:09.397Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=TH&hl=en"
     }
   },
@@ -3821,7 +3821,7 @@
           "displayPrice": "USD 129.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:04.513Z",
+      "checkedAt": "2026-12-13T17:32:08.529Z",
       "sourceUrl": "https://apps.apple.com/tj/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3845,7 +3845,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:06.753Z",
+      "checkedAt": "2026-12-13T17:32:09.983Z",
       "sourceUrl": "https://apps.apple.com/tm/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3869,7 +3869,7 @@
           "displayPrice": "$124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:06.270Z",
+      "checkedAt": "2026-12-13T17:32:09.766Z",
       "sourceUrl": "https://apps.apple.com/tn/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3883,7 +3883,7 @@
           "displayPrice": "USD 20.00"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:06.193Z",
+      "checkedAt": "2026-12-13T17:32:09.357Z",
       "sourceUrl": "https://apps.apple.com/to/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3891,7 +3891,7 @@
     "google": {
       "currency": "TRY",
       "range": "TRY 999.99 - TRY 12,999.99 per item",
-      "checkedAt": "2026-12-12T18:04:06.598Z",
+      "checkedAt": "2026-12-13T17:32:10.246Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=TR&hl=en"
     },
     "apple": {
@@ -3913,7 +3913,7 @@
           "displayPrice": "₺6.999,99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:06.416Z",
+      "checkedAt": "2026-12-13T17:32:09.858Z",
       "sourceUrl": "https://apps.apple.com/tr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3937,7 +3937,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:06.120Z",
+      "checkedAt": "2026-12-13T17:32:09.615Z",
       "sourceUrl": "https://apps.apple.com/tt/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3961,13 +3961,13 @@
           "displayPrice": "$3,990.00"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:04.287Z",
+      "checkedAt": "2026-12-13T17:32:08.129Z",
       "sourceUrl": "https://apps.apple.com/tw/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "TWD",
       "range": "NT$690.00 - NT$8,625.00 per item",
-      "checkedAt": "2026-12-12T18:04:04.480Z",
+      "checkedAt": "2026-12-13T17:32:08.317Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=TW&hl=en"
     }
   },
@@ -3975,7 +3975,7 @@
     "google": {
       "currency": "TZS",
       "range": "TSh 59,900.00 - TSh 748,750.00 per item",
-      "checkedAt": "2026-12-12T18:04:05.566Z",
+      "checkedAt": "2026-12-13T17:32:08.943Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=TZ&hl=en"
     },
     "apple": {
@@ -3997,7 +3997,7 @@
           "displayPrice": "349,900.00 TZS"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:05.346Z",
+      "checkedAt": "2026-12-13T17:32:08.779Z",
       "sourceUrl": "https://apps.apple.com/tz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4005,7 +4005,7 @@
     "google": {
       "currency": "UAH",
       "range": "979,99 UAH - 12 249,88 UAH per item",
-      "checkedAt": "2026-12-12T18:04:07.541Z",
+      "checkedAt": "2026-12-13T17:32:10.753Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=UA&hl=en"
     },
     "apple": {
@@ -4027,7 +4027,7 @@
           "displayPrice": "149,99 USD"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:07.314Z",
+      "checkedAt": "2026-12-13T17:32:10.532Z",
       "sourceUrl": "https://apps.apple.com/ua/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4051,7 +4051,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:07.155Z",
+      "checkedAt": "2026-12-13T17:32:10.483Z",
       "sourceUrl": "https://apps.apple.com/ug/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4075,13 +4075,13 @@
           "displayPrice": "$124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:07.501Z",
+      "checkedAt": "2026-12-13T17:32:10.808Z",
       "sourceUrl": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "USD",
       "range": "$20.00 - $700.00 per item",
-      "checkedAt": "2026-12-12T18:04:07.752Z",
+      "checkedAt": "2026-12-13T17:32:10.975Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=US&hl=en"
     }
   },
@@ -4105,7 +4105,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:08.326Z",
+      "checkedAt": "2026-12-13T17:32:11.336Z",
       "sourceUrl": "https://apps.apple.com/uy/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4129,13 +4129,13 @@
           "displayPrice": "USD 129.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:08.192Z",
+      "checkedAt": "2026-12-13T17:32:11.234Z",
       "sourceUrl": "https://apps.apple.com/uz/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "UZS",
       "range": "UZS 264,000.00 - UZS 3,300,000.00 per item",
-      "checkedAt": "2026-12-12T18:04:08.397Z",
+      "checkedAt": "2026-12-13T17:32:11.434Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=UZ&hl=en"
     }
   },
@@ -4143,7 +4143,7 @@
     "google": {
       "currency": "EUR",
       "range": "€18.99 - €237.38 if billed through Play",
-      "checkedAt": "2026-12-12T18:04:09.762Z",
+      "checkedAt": "2026-12-13T17:32:11.782Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=VA&hl=en"
     }
   },
@@ -4167,7 +4167,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:03:59.470Z",
+      "checkedAt": "2026-12-13T17:32:04.379Z",
       "sourceUrl": "https://apps.apple.com/vc/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4175,7 +4175,7 @@
     "google": {
       "currency": "VND",
       "range": "₫499,000 - ₫6,237,500 per item",
-      "checkedAt": "2026-12-12T18:04:09.497Z",
+      "checkedAt": "2026-12-13T17:32:12.205Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=VN&hl=en"
     },
     "apple": {
@@ -4197,7 +4197,7 @@
           "displayPrice": "3.999.000đ"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:09.306Z",
+      "checkedAt": "2026-12-13T17:32:11.910Z",
       "sourceUrl": "https://apps.apple.com/vn/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4221,7 +4221,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:08.519Z",
+      "checkedAt": "2026-12-13T17:32:11.389Z",
       "sourceUrl": "https://apps.apple.com/vu/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4245,13 +4245,13 @@
           "displayPrice": "R2,499.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:02.411Z",
+      "checkedAt": "2026-12-13T17:32:06.824Z",
       "sourceUrl": "https://apps.apple.com/za/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "ZAR",
       "range": "R 399,99 - R 4 999,88 per item",
-      "checkedAt": "2026-12-12T18:04:02.619Z",
+      "checkedAt": "2026-12-13T17:32:07.023Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=ZA&hl=en"
     }
   },
@@ -4275,7 +4275,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:09.233Z",
+      "checkedAt": "2026-12-13T17:32:11.966Z",
       "sourceUrl": "https://apps.apple.com/zm/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4299,7 +4299,7 @@
           "displayPrice": "USD 149.99"
         }
       ],
-      "checkedAt": "2026-12-12T18:04:09.352Z",
+      "checkedAt": "2026-12-13T17:32:12.116Z",
       "sourceUrl": "https://apps.apple.com/zw/app/claude-by-anthropic/id6473753684"
     }
   }
