@@ -229,7 +229,7 @@ def fetch_apple_price(country_code: str, timeout: int = DEFAULT_TIMEOUT, retries
     """
     Fetch public Apple App Store page for Claude.
     Validates redirect to prevent redirecting away from the target country/app.
-    Maps explicitly named Claude Pro/Max plans.
+    Maps explicitly named Claude Pro/Max/Ultra plans.
     """
     country_lower = country_code.lower()
     source_url = f"https://apps.apple.com/{country_lower}/app/claude-by-anthropic/id6473753684"
@@ -307,7 +307,7 @@ def fetch_apple_price(country_code: str, timeout: int = DEFAULT_TIMEOUT, retries
     # 4. Fallback regex for definition lists or generic Claude plan mentions
     if not raw_items:
         generic_matches = re.findall(
-            r'(Claude\s+(?:Pro|Max(?:\s+\d+x)?)[^<>\n\r]{0,30})\s*<[^>]+>\s*([^<>\n\r]{1,15}\d[\d,.\s\u00a0]*[^<>\n\r]{0,10})',
+            r'(Claude\s+(?:Pro|Ultra|Max(?:\s+\d+x)?)[^<>\n\r]{0,30})\s*<[^>]+>\s*([^<>\n\r]{1,15}\d[\d,.\s\u00a0]*[^<>\n\r]{0,10})',
             body_text,
             re.IGNORECASE,
         )
@@ -323,8 +323,8 @@ def fetch_apple_price(country_code: str, timeout: int = DEFAULT_TIMEOUT, retries
 
     # Deduplicate and sort items into standard atlas order:
     # 1. Pro monthly
-    # 2. Max 5x monthly
-    # 3. Max 20x monthly
+    # 2. Max monthly
+    # 3. Ultra monthly
     # 4. Pro annual
     unique_items: Dict[Tuple[str, str], str] = {}
     for item in raw_items:
@@ -335,8 +335,8 @@ def fetch_apple_price(country_code: str, timeout: int = DEFAULT_TIMEOUT, retries
 
     ordered_keys = [
         ("Pro", "monthly"),
-        ("Max 5x", "monthly"),
-        ("Max 20x", "monthly"),
+        ("Max", "monthly"),
+        ("Ultra", "monthly"),
         ("Pro", "annual"),
     ]
 
@@ -440,11 +440,13 @@ def fetch_apple_price(country_code: str, timeout: int = DEFAULT_TIMEOUT, retries
 def _classify_and_add_apple_item(title: str, price: str, out_items: List[Dict[str, str]]) -> None:
     """Classify in-app purchase title into plan/period and add if valid."""
     title_lower = re.sub(r"\s+", " ", title.lower()).strip()
-    plan_match = re.match(r"^claude (pro|max(?: (?:5x|20x))?)\b", title_lower)
+    plan_match = re.match(r"^claude (pro|ultra|max(?: (?:5x|20x))?)\b", title_lower)
     period_match = re.search(r"\b(monthly|annual|yearly)\b", title_lower)
     if not plan_match or not period_match:
         return
-    plan = {"pro": "Pro", "max": "Max", "max 5x": "Max 5x", "max 20x": "Max 20x"}[plan_match.group(1)]
+    # Anthropic renamed its 5x Max tier to Max and its 20x Max tier to Ultra in October 2026;
+    # map the retired labels onto the current names so storefronts stay comparable.
+    plan = {"pro": "Pro", "max": "Max", "ultra": "Ultra", "max 5x": "Max", "max 20x": "Ultra"}[plan_match.group(1)]
     period = "monthly" if period_match.group(1) == "monthly" else "annual"
 
     # Price validation
@@ -676,7 +678,7 @@ def validate_prices_schema(prices: Dict[str, Any]) -> Tuple[bool, List[str]]:
                             errors.append(f"[{code}] apple item #{idx} missing required fields (plan, period, displayPrice).")
                         else:
                             key = (item["plan"], item["period"])
-                            if item["plan"] not in {"Pro", "Max", "Max 5x", "Max 20x"} or item["period"] not in {"monthly", "annual"}:
+                            if item["plan"] not in {"Pro", "Max", "Ultra"} or item["period"] not in {"monthly", "annual"}:
                                 errors.append(f"[{code}] apple item #{idx} has an unknown plan or period.")
                             if key in seen:
                                 errors.append(f"[{code}] apple has duplicate item {key}.")

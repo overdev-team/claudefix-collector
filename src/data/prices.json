@@ -3,7 +3,7 @@
     "google": {
       "currency": "AED",
       "range": "AED 79.99 - AED 999.88 per item",
-      "checkedAt": "2026-12-13T17:32:10.910Z",
+      "checkedAt": "2026-12-14T07:28:47.132Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=AE&hl=en"
     },
     "apple": {
@@ -15,17 +15,22 @@
           "displayPrice": "AED 79.99"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "AED 799.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "AED 499.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "AED 999.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "AED 799.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:10.655Z",
+      "checkedAt": "2026-12-14T07:28:44.000Z",
       "sourceUrl": "https://apps.apple.com/ae/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -39,17 +44,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:35.896Z",
+      "checkedAt": "2026-12-14T07:24:23.181Z",
       "sourceUrl": "https://apps.apple.com/ag/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -63,17 +73,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:34.939Z",
+      "checkedAt": "2026-12-14T07:24:18.439Z",
       "sourceUrl": "https://apps.apple.com/al/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -87,17 +102,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:35.970Z",
+      "checkedAt": "2026-12-14T07:24:25.452Z",
       "sourceUrl": "https://apps.apple.com/am/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -111,17 +131,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:35.114Z",
+      "checkedAt": "2026-12-14T07:24:19.687Z",
       "sourceUrl": "https://apps.apple.com/ao/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -135,23 +160,28 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:36.248Z",
+      "checkedAt": "2026-12-14T07:24:26.124Z",
       "sourceUrl": "https://apps.apple.com/ar/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "ARS",
       "range": "ARS 29,900.00 - ARS 373,750.00 per item",
-      "checkedAt": "2026-12-13T17:31:36.465Z",
+      "checkedAt": "2026-12-14T07:24:30.583Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=AR&hl=en"
     }
   },
@@ -159,7 +189,7 @@
     "google": {
       "currency": "EUR",
       "range": "€ 22,00 - € 275,00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:37.221Z",
+      "checkedAt": "2026-12-14T07:24:31.786Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=AT&hl=en"
     },
     "apple": {
@@ -171,17 +201,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:37.007Z",
+      "checkedAt": "2026-12-14T07:24:29.105Z",
       "sourceUrl": "https://apps.apple.com/at/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -195,23 +230,28 @@
           "displayPrice": "$30.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$349.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$199.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$399.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$349.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:36.204Z",
+      "checkedAt": "2026-12-14T07:24:29.294Z",
       "sourceUrl": "https://apps.apple.com/au/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "AUD",
       "range": "$33.99 - $424.88 per item",
-      "checkedAt": "2026-12-13T17:31:36.425Z",
+      "checkedAt": "2026-12-14T07:24:31.644Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=AU&hl=en"
     }
   },
@@ -225,23 +265,28 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:37.252Z",
+      "checkedAt": "2026-12-14T07:24:33.767Z",
       "sourceUrl": "https://apps.apple.com/az/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "AZN",
       "range": "AZN 34.00 - AZN 425.00 per item",
-      "checkedAt": "2026-12-13T17:31:37.444Z",
+      "checkedAt": "2026-12-14T07:24:37.247Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=AZ&hl=en"
     }
   },
@@ -255,17 +300,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:39.270Z",
+      "checkedAt": "2026-12-14T07:24:54.914Z",
       "sourceUrl": "https://apps.apple.com/ba/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -279,17 +329,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:37.955Z",
+      "checkedAt": "2026-12-14T07:24:39.407Z",
       "sourceUrl": "https://apps.apple.com/bb/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -297,7 +352,7 @@
     "google": {
       "currency": "BDT",
       "range": "BDT 2,700.00 - BDT 33,750.00 per item",
-      "checkedAt": "2026-12-13T17:31:38.059Z",
+      "checkedAt": "2026-12-14T07:24:38.713Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=BD&hl=en"
     }
   },
@@ -305,7 +360,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:38.552Z",
+      "checkedAt": "2026-12-14T07:24:52.411Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=BE&hl=en"
     },
     "apple": {
@@ -317,17 +372,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:38.357Z",
+      "checkedAt": "2026-12-14T07:24:45.497Z",
       "sourceUrl": "https://apps.apple.com/be/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -341,17 +401,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:40.646Z",
+      "checkedAt": "2026-12-14T07:25:01.484Z",
       "sourceUrl": "https://apps.apple.com/bf/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -359,7 +424,7 @@
     "google": {
       "currency": "EUR",
       "range": "€20.45 - €255.58 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:40.303Z",
+      "checkedAt": "2026-12-14T07:25:05.836Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=BG&hl=en"
     },
     "apple": {
@@ -371,17 +436,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:40.130Z",
+      "checkedAt": "2026-12-14T07:25:03.301Z",
       "sourceUrl": "https://apps.apple.com/bg/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -389,7 +459,7 @@
     "google": {
       "currency": "USD",
       "range": "$22.00 - $275.00 per item",
-      "checkedAt": "2026-12-13T17:31:37.484Z",
+      "checkedAt": "2026-12-14T07:24:38.039Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=BH&hl=en"
     },
     "apple": {
@@ -401,17 +471,22 @@
           "displayPrice": "$22.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$229.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$129.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$229.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:37.307Z",
+      "checkedAt": "2026-12-14T07:24:35.168Z",
       "sourceUrl": "https://apps.apple.com/bh/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -425,17 +500,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:38.887Z",
+      "checkedAt": "2026-12-14T07:24:44.231Z",
       "sourceUrl": "https://apps.apple.com/bj/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -449,17 +529,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:40.219Z",
+      "checkedAt": "2026-12-14T07:25:01.613Z",
       "sourceUrl": "https://apps.apple.com/bn/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -467,7 +552,7 @@
     "google": {
       "currency": "BOB",
       "range": "BOB 240.00 - BOB 2,975.00 per item",
-      "checkedAt": "2026-12-13T17:31:39.531Z",
+      "checkedAt": "2026-12-14T07:24:58.927Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=BO&hl=en"
     },
     "apple": {
@@ -479,17 +564,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:39.344Z",
+      "checkedAt": "2026-12-14T07:24:51.854Z",
       "sourceUrl": "https://apps.apple.com/bo/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -503,23 +593,28 @@
           "displayPrice": "R$ 129,90"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "R$ 1.299,90"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "R$ 799,90"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "R$ 1.499,90"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "R$ 1.299,90"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:39.871Z",
+      "checkedAt": "2026-12-14T07:24:56.383Z",
       "sourceUrl": "https://apps.apple.com/br/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "BRL",
       "range": "R$110.00 - R$1,375.00 per item",
-      "checkedAt": "2026-12-13T17:31:40.098Z",
+      "checkedAt": "2026-12-14T07:24:59.376Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=BR&hl=en"
     }
   },
@@ -533,17 +628,22 @@
           "displayPrice": "USD 22.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 229.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 129.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 229.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:37.181Z",
+      "checkedAt": "2026-12-14T07:24:38.065Z",
       "sourceUrl": "https://apps.apple.com/bs/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -557,17 +657,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:38.824Z",
+      "checkedAt": "2026-12-14T07:24:50.062Z",
       "sourceUrl": "https://apps.apple.com/bt/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -581,17 +686,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:39.730Z",
+      "checkedAt": "2026-12-14T07:24:55.517Z",
       "sourceUrl": "https://apps.apple.com/bw/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -605,17 +715,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:38.315Z",
+      "checkedAt": "2026-12-14T07:24:46.811Z",
       "sourceUrl": "https://apps.apple.com/bz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -629,23 +744,28 @@
           "displayPrice": "$28.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$299.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$179.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$349.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$299.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:41.741Z",
+      "checkedAt": "2026-12-14T07:25:13.500Z",
       "sourceUrl": "https://apps.apple.com/ca/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "CAD",
       "range": "$28.00 - $350.00 per item",
-      "checkedAt": "2026-12-13T17:31:41.889Z",
+      "checkedAt": "2026-12-14T07:25:16.674Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CA&hl=en"
     }
   },
@@ -659,17 +779,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:42.954Z",
+      "checkedAt": "2026-12-14T07:25:24.310Z",
       "sourceUrl": "https://apps.apple.com/cd/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -683,17 +808,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:43.454Z",
+      "checkedAt": "2026-12-14T07:25:24.780Z",
       "sourceUrl": "https://apps.apple.com/cg/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -701,7 +831,7 @@
     "google": {
       "currency": "CHF",
       "range": "CHF 20.00 - CHF 250.00 per item",
-      "checkedAt": "2026-12-13T17:32:08.589Z",
+      "checkedAt": "2026-12-14T07:28:27.941Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CH&hl=en"
     },
     "apple": {
@@ -713,17 +843,22 @@
           "displayPrice": "CHF 18.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "CHF 200.00"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "CHF 100.00"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "CHF 200.00"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "CHF 200.00"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:08.381Z",
+      "checkedAt": "2026-12-14T07:28:24.387Z",
       "sourceUrl": "https://apps.apple.com/ch/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -731,7 +866,7 @@
     "google": {
       "currency": "XOF",
       "range": "F CFA 12,281 - F CFA 153,512 per item",
-      "checkedAt": "2026-12-13T17:31:43.823Z",
+      "checkedAt": "2026-12-14T07:25:30.199Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CI&hl=en"
     },
     "apple": {
@@ -743,17 +878,22 @@
           "displayPrice": "25,00 $US"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 $US"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 $US"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 $US"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 $US"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:43.629Z",
+      "checkedAt": "2026-12-14T07:25:28.104Z",
       "sourceUrl": "https://apps.apple.com/ci/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -767,23 +907,28 @@
           "displayPrice": "$22.990"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$249.990"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$149.990"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$299.990"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$249.990"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:42.485Z",
+      "checkedAt": "2026-12-14T07:25:17.156Z",
       "sourceUrl": "https://apps.apple.com/cl/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "CLP",
       "range": "CLP 19,990 - CLP 249,875 per item",
-      "checkedAt": "2026-12-13T17:31:42.754Z",
+      "checkedAt": "2026-12-14T07:25:19.923Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CL&hl=en"
     }
   },
@@ -791,7 +936,7 @@
     "google": {
       "currency": "XAF",
       "range": "FCFA 13,490 - FCFA 169,900 per item",
-      "checkedAt": "2026-12-13T17:31:41.642Z",
+      "checkedAt": "2026-12-14T07:25:10.532Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CM&hl=en"
     },
     "apple": {
@@ -803,17 +948,22 @@
           "displayPrice": "25,00 $US"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 $US"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 $US"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 $US"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 $US"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:41.473Z",
+      "checkedAt": "2026-12-14T07:25:08.357Z",
       "sourceUrl": "https://apps.apple.com/cm/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -821,7 +971,7 @@
     "google": {
       "currency": "COP",
       "range": "COP 63,490 - COP 789,900 per item",
-      "checkedAt": "2026-12-13T17:31:42.878Z",
+      "checkedAt": "2026-12-14T07:25:22.714Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CO&hl=en"
     },
     "apple": {
@@ -833,17 +983,22 @@
           "displayPrice": "$ 99.900,00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$ 999.900,00"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$ 599.900,00"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$ 1.199.900,00"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$ 999.900,00"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:42.647Z",
+      "checkedAt": "2026-12-14T07:25:19.112Z",
       "sourceUrl": "https://apps.apple.com/co/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -851,7 +1006,7 @@
     "google": {
       "currency": "CRC",
       "range": "CRC 10,600.00 - CRC 132,500.00 per item",
-      "checkedAt": "2026-12-13T17:31:43.949Z",
+      "checkedAt": "2026-12-14T07:25:28.948Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CR&hl=en"
     },
     "apple": {
@@ -863,17 +1018,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:43.745Z",
+      "checkedAt": "2026-12-14T07:25:26.655Z",
       "sourceUrl": "https://apps.apple.com/cr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -892,7 +1052,7 @@
           "displayPrice": "USD 124.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:40.916Z",
+      "checkedAt": "2026-12-14T07:25:07.391Z",
       "sourceUrl": "https://apps.apple.com/cv/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -900,7 +1060,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:44.607Z",
+      "checkedAt": "2026-12-14T07:25:31.705Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CY&hl=en"
     },
     "apple": {
@@ -912,17 +1072,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:44.429Z",
+      "checkedAt": "2026-12-14T07:25:29.736Z",
       "sourceUrl": "https://apps.apple.com/cy/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -930,7 +1095,7 @@
     "google": {
       "currency": "CZK",
       "range": "499,00 CZK - 6 237,50 CZK if billed through Play",
-      "checkedAt": "2026-12-13T17:31:44.723Z",
+      "checkedAt": "2026-12-14T07:25:34.327Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=CZ&hl=en"
     },
     "apple": {
@@ -942,17 +1107,22 @@
           "displayPrice": "499,00 Kč"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "5 990,00 Kč"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "3 490,00 Kč"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "6 990,00 Kč"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "5 990,00 Kč"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:44.561Z",
+      "checkedAt": "2026-12-14T07:25:32.382Z",
       "sourceUrl": "https://apps.apple.com/cz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -966,23 +1136,28 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:49.541Z",
+      "checkedAt": "2026-12-14T07:26:03.809Z",
       "sourceUrl": "https://apps.apple.com/de/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:49.790Z",
+      "checkedAt": "2026-12-14T07:26:06.703Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=DE&hl=en"
     }
   },
@@ -990,7 +1165,7 @@
     "google": {
       "currency": "DKK",
       "range": "159,99 kr. - 1.990,00 kr. if billed through Play",
-      "checkedAt": "2026-12-13T17:31:45.024Z",
+      "checkedAt": "2026-12-14T07:25:35.525Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=DK&hl=en"
     },
     "apple": {
@@ -1002,17 +1177,22 @@
           "displayPrice": "179,00 kr"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "1.999,00 kr"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "999,00 kr"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "1.999,00 kr"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "1.999,00 kr"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:44.830Z",
+      "checkedAt": "2026-12-14T07:25:33.439Z",
       "sourceUrl": "https://apps.apple.com/dk/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1026,7 +1206,7 @@
           "displayPrice": "USD 20.00"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:45.368Z",
+      "checkedAt": "2026-12-14T07:25:35.573Z",
       "sourceUrl": "https://apps.apple.com/dm/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1040,17 +1220,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:45.575Z",
+      "checkedAt": "2026-12-14T07:25:36.951Z",
       "sourceUrl": "https://apps.apple.com/do/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1058,7 +1243,7 @@
     "google": {
       "currency": "DZD",
       "range": "DZD 2,675.00 - DZD 33,437.50 per item",
-      "checkedAt": "2026-12-13T17:31:35.369Z",
+      "checkedAt": "2026-12-14T07:24:23.329Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=DZ&hl=en"
     },
     "apple": {
@@ -1070,17 +1255,22 @@
           "displayPrice": "$20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:35.077Z",
+      "checkedAt": "2026-12-14T07:24:20.511Z",
       "sourceUrl": "https://apps.apple.com/dz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1088,7 +1278,7 @@
     "google": {
       "currency": "USD",
       "range": "$20.00 - $250.00 per item",
-      "checkedAt": "2026-12-13T17:31:46.356Z",
+      "checkedAt": "2026-12-14T07:25:43.744Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=EC&hl=en"
     },
     "apple": {
@@ -1100,17 +1290,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:46.063Z",
+      "checkedAt": "2026-12-14T07:25:39.189Z",
       "sourceUrl": "https://apps.apple.com/ec/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1118,7 +1313,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:47.179Z",
+      "checkedAt": "2026-12-14T07:25:51.199Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=EE&hl=en"
     },
     "apple": {
@@ -1130,17 +1325,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:47.025Z",
+      "checkedAt": "2026-12-14T07:25:48.368Z",
       "sourceUrl": "https://apps.apple.com/ee/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1148,7 +1348,7 @@
     "google": {
       "currency": "EGP",
       "range": "EGP 1,099.99 - EGP 13,749.88 per item",
-      "checkedAt": "2026-12-13T17:31:46.187Z",
+      "checkedAt": "2026-12-14T07:25:43.791Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=EG&hl=en"
     },
     "apple": {
@@ -1160,17 +1360,22 @@
           "displayPrice": "EGP 999.99"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "EGP 9,999.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "EGP 6,999.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "EGP 12,999.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "EGP 9,999.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:45.986Z",
+      "checkedAt": "2026-12-14T07:25:40.687Z",
       "sourceUrl": "https://apps.apple.com/eg/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1178,7 +1383,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:32:07.667Z",
+      "checkedAt": "2026-12-14T07:28:22.327Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=ES&hl=en"
     },
     "apple": {
@@ -1190,17 +1395,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:07.468Z",
+      "checkedAt": "2026-12-14T07:28:20.428Z",
       "sourceUrl": "https://apps.apple.com/es/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1208,7 +1418,7 @@
     "google": {
       "currency": "ETB",
       "range": "ETB 3,200.00 - ETB 40,300.00 per item",
-      "checkedAt": "2026-12-13T17:31:47.905Z",
+      "checkedAt": "2026-12-14T07:26:01.283Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=ET&hl=en"
     }
   },
@@ -1216,7 +1426,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:48.259Z",
+      "checkedAt": "2026-12-14T07:26:00.708Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=FI&hl=en"
     },
     "apple": {
@@ -1228,17 +1438,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:48.062Z",
+      "checkedAt": "2026-12-14T07:25:57.428Z",
       "sourceUrl": "https://apps.apple.com/fi/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1252,17 +1467,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:47.831Z",
+      "checkedAt": "2026-12-14T07:25:55.131Z",
       "sourceUrl": "https://apps.apple.com/fj/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1270,7 +1490,7 @@
     "google": {
       "currency": "USD",
       "range": "US$20.00 - US$250.00 per item",
-      "checkedAt": "2026-12-13T17:31:58.847Z",
+      "checkedAt": "2026-12-14T07:27:15.547Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=FM&hl=en"
     },
     "apple": {
@@ -1282,7 +1502,7 @@
           "displayPrice": "USD 20.00"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:58.600Z",
+      "checkedAt": "2026-12-14T07:27:12.888Z",
       "sourceUrl": "https://apps.apple.com/fm/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1290,7 +1510,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:48.616Z",
+      "checkedAt": "2026-12-14T07:26:01.352Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=FR&hl=en"
     },
     "apple": {
@@ -1302,17 +1522,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:48.435Z",
+      "checkedAt": "2026-12-14T07:25:58.530Z",
       "sourceUrl": "https://apps.apple.com/fr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1326,17 +1551,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:48.699Z",
+      "checkedAt": "2026-12-14T07:26:01.900Z",
       "sourceUrl": "https://apps.apple.com/ga/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1350,23 +1580,28 @@
           "displayPrice": "£20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "£199.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "£119.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "£249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "£199.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:11.060Z",
+      "checkedAt": "2026-12-14T07:28:47.337Z",
       "sourceUrl": "https://apps.apple.com/gb/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "GBP",
       "range": "£18.00 - £225.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:32:11.272Z",
+      "checkedAt": "2026-12-14T07:28:49.595Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=GB&hl=en"
     }
   },
@@ -1380,17 +1615,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:49.926Z",
+      "checkedAt": "2026-12-14T07:26:09.931Z",
       "sourceUrl": "https://apps.apple.com/gd/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1398,7 +1638,7 @@
     "google": {
       "currency": "GEL",
       "range": "69,00 ₾ - 862,50 ₾ per item",
-      "checkedAt": "2026-12-13T17:31:49.166Z",
+      "checkedAt": "2026-12-14T07:26:06.675Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=GE&hl=en"
     },
     "apple": {
@@ -1410,17 +1650,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:48.926Z",
+      "checkedAt": "2026-12-14T07:26:04.459Z",
       "sourceUrl": "https://apps.apple.com/ge/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1428,7 +1673,7 @@
     "google": {
       "currency": "GHS",
       "range": "GH₵254.99 - GH₵3,190.00 per item",
-      "checkedAt": "2026-12-13T17:31:49.887Z",
+      "checkedAt": "2026-12-14T07:26:10.347Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=GH&hl=en"
     },
     "apple": {
@@ -1440,17 +1685,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:49.699Z",
+      "checkedAt": "2026-12-14T07:26:07.654Z",
       "sourceUrl": "https://apps.apple.com/gh/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1464,17 +1714,17 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:48.790Z",
+      "checkedAt": "2026-12-14T07:26:05.412Z",
       "sourceUrl": "https://apps.apple.com/gm/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1482,7 +1732,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:49.751Z",
+      "checkedAt": "2026-12-14T07:26:12.107Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=GR&hl=en"
     },
     "apple": {
@@ -1494,17 +1744,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:49.574Z",
+      "checkedAt": "2026-12-14T07:26:08.866Z",
       "sourceUrl": "https://apps.apple.com/gr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1518,17 +1773,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:50.489Z",
+      "checkedAt": "2026-12-14T07:26:10.398Z",
       "sourceUrl": "https://apps.apple.com/gt/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1540,9 +1800,14 @@
           "plan": "Pro",
           "period": "monthly",
           "displayPrice": "USD 20.00"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:50.808Z",
+      "checkedAt": "2026-12-14T07:26:15.026Z",
       "sourceUrl": "https://apps.apple.com/gw/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1556,17 +1821,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:50.845Z",
+      "checkedAt": "2026-12-14T07:26:15.053Z",
       "sourceUrl": "https://apps.apple.com/gy/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1580,17 +1850,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:51.527Z",
+      "checkedAt": "2026-12-14T07:26:19.086Z",
       "sourceUrl": "https://apps.apple.com/hn/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1598,7 +1873,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:43.902Z",
+      "checkedAt": "2026-12-14T07:25:33.002Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=HR&hl=en"
     },
     "apple": {
@@ -1610,17 +1885,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:43.739Z",
+      "checkedAt": "2026-12-14T07:25:30.442Z",
       "sourceUrl": "https://apps.apple.com/hr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1628,7 +1908,7 @@
     "google": {
       "currency": "HUF",
       "range": "7 990 HUF - 99 900 HUF if billed through Play",
-      "checkedAt": "2026-12-13T17:31:51.827Z",
+      "checkedAt": "2026-12-14T07:26:23.816Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=HU&hl=en"
     },
     "apple": {
@@ -1640,17 +1920,22 @@
           "displayPrice": "HUF8,990.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "HUF99,990.00"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "HUF59,990.00"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "HUF99,990.00"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "HUF99,990.00"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:51.640Z",
+      "checkedAt": "2026-12-14T07:26:21.010Z",
       "sourceUrl": "https://apps.apple.com/hu/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1658,7 +1943,7 @@
     "google": {
       "currency": "IDR",
       "range": "Rp 349.000 - Rp 4.362.500 per item",
-      "checkedAt": "2026-12-13T17:31:52.784Z",
+      "checkedAt": "2026-12-14T07:26:27.426Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=ID&hl=en"
     },
     "apple": {
@@ -1670,17 +1955,22 @@
           "displayPrice": "Rp 349ribu"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "Rp 3,999juta"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "Rp 1,999juta"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "Rp 3,999juta"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "Rp 3,999juta"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:52.565Z",
+      "checkedAt": "2026-12-14T07:26:24.668Z",
       "sourceUrl": "https://apps.apple.com/id/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1688,7 +1978,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:53.133Z",
+      "checkedAt": "2026-12-14T07:26:28.839Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=IE&hl=en"
     },
     "apple": {
@@ -1700,17 +1990,22 @@
           "displayPrice": "€22.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "€249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "€149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "€299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "€249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:52.958Z",
+      "checkedAt": "2026-12-14T07:26:26.515Z",
       "sourceUrl": "https://apps.apple.com/ie/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1718,7 +2013,7 @@
     "google": {
       "currency": "ILS",
       "range": "₪59.99 - ₪744.99 per item",
-      "checkedAt": "2026-12-13T17:31:53.047Z",
+      "checkedAt": "2026-12-14T07:26:35.969Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=IL&hl=en"
     },
     "apple": {
@@ -1730,17 +2025,22 @@
           "displayPrice": "₪69.90"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "₪799.90"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "₪449.90"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "₪899.90"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "₪799.90"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:52.828Z",
+      "checkedAt": "2026-12-14T07:26:33.092Z",
       "sourceUrl": "https://apps.apple.com/il/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1754,23 +2054,28 @@
           "displayPrice": "₹ 1,999"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "₹ 19,900"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "₹ 12,900"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "₹ 24,900"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "₹ 19,900"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:52.314Z",
+      "checkedAt": "2026-12-14T07:26:25.309Z",
       "sourceUrl": "https://apps.apple.com/in/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "INR",
       "range": "₹1,999.00 - ₹24,987.50 per item",
-      "checkedAt": "2026-12-13T17:31:52.494Z",
+      "checkedAt": "2026-12-14T07:26:27.819Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=IN&hl=en"
     }
   },
@@ -1778,7 +2083,7 @@
     "google": {
       "currency": "IQD",
       "range": "IQD 26,200 - IQD 327,500 per item",
-      "checkedAt": "2026-12-13T17:31:52.866Z",
+      "checkedAt": "2026-12-14T07:26:30.038Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=IQ&hl=en"
     },
     "apple": {
@@ -1790,17 +2095,22 @@
           "displayPrice": "$20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:52.602Z",
+      "checkedAt": "2026-12-14T07:26:27.300Z",
       "sourceUrl": "https://apps.apple.com/iq/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1814,17 +2124,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:51.916Z",
+      "checkedAt": "2026-12-14T07:26:21.855Z",
       "sourceUrl": "https://apps.apple.com/is/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1832,7 +2147,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:53.948Z",
+      "checkedAt": "2026-12-14T07:26:31.398Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=IT&hl=en"
     },
     "apple": {
@@ -1844,17 +2159,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:53.698Z",
+      "checkedAt": "2026-12-14T07:26:29.568Z",
       "sourceUrl": "https://apps.apple.com/it/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1868,17 +2188,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:53.632Z",
+      "checkedAt": "2026-12-14T07:26:31.181Z",
       "sourceUrl": "https://apps.apple.com/jm/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1886,7 +2211,7 @@
     "google": {
       "currency": "JOD",
       "range": "JOD 14.150 - JOD 176.880 per item",
-      "checkedAt": "2026-12-13T17:31:54.088Z",
+      "checkedAt": "2026-12-14T07:26:36.195Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=JO&hl=en"
     }
   },
@@ -1900,23 +2225,28 @@
           "displayPrice": "¥3,000"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "¥35,000"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "¥20,000"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "¥40,000"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "¥35,000"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:53.572Z",
+      "checkedAt": "2026-12-14T07:26:32.808Z",
       "sourceUrl": "https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "JPY",
       "range": "¥3,400 - ¥42,500 per item",
-      "checkedAt": "2026-12-13T17:31:53.781Z",
+      "checkedAt": "2026-12-14T07:26:35.183Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=JP&hl=en"
     }
   },
@@ -1924,7 +2254,7 @@
     "google": {
       "currency": "KES",
       "range": "Ksh 3,000.00 - Ksh 37,500.00 per item",
-      "checkedAt": "2026-12-13T17:31:55.064Z",
+      "checkedAt": "2026-12-14T07:26:45.630Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=KE&hl=en"
     },
     "apple": {
@@ -1936,17 +2266,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:54.769Z",
+      "checkedAt": "2026-12-14T07:26:38.651Z",
       "sourceUrl": "https://apps.apple.com/ke/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1960,17 +2295,22 @@
           "displayPrice": "USD 22.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 229.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 129.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 229.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:54.904Z",
+      "checkedAt": "2026-12-14T07:26:42.605Z",
       "sourceUrl": "https://apps.apple.com/kg/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -1978,7 +2318,7 @@
     "google": {
       "currency": "USD",
       "range": "$22.00 - $275.00 per item",
-      "checkedAt": "2026-12-13T17:31:41.328Z",
+      "checkedAt": "2026-12-14T07:25:11.586Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=KH&hl=en"
     },
     "apple": {
@@ -1990,17 +2330,22 @@
           "displayPrice": "USD 22.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 229.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 129.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 229.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:41.162Z",
+      "checkedAt": "2026-12-14T07:25:09.149Z",
       "sourceUrl": "https://apps.apple.com/kh/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2014,17 +2359,17 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:04.462Z",
+      "checkedAt": "2026-12-14T07:27:55.521Z",
       "sourceUrl": "https://apps.apple.com/kn/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2038,23 +2383,28 @@
           "displayPrice": "￦33,000"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "￦349,000"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "￦199,000"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "￦449,000"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "￦349,000"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:06.904Z",
+      "checkedAt": "2026-12-14T07:28:16.018Z",
       "sourceUrl": "https://apps.apple.com/kr/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "KRW",
       "range": "₩30,000 - ₩375,000 per item",
-      "checkedAt": "2026-12-13T17:32:07.094Z",
+      "checkedAt": "2026-12-14T07:28:17.820Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=KR&hl=en"
     }
   },
@@ -2062,7 +2412,7 @@
     "google": {
       "currency": "USD",
       "range": "$20.00 - $250.00 per item",
-      "checkedAt": "2026-12-13T17:31:55.024Z",
+      "checkedAt": "2026-12-14T07:26:45.657Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=KW&hl=en"
     },
     "apple": {
@@ -2092,7 +2442,7 @@
     "google": {
       "currency": "KZT",
       "range": "KZT 9,990.00 - KZT 124,875.00 per item",
-      "checkedAt": "2026-12-13T17:31:54.545Z",
+      "checkedAt": "2026-12-14T07:26:39.956Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=KZ&hl=en"
     },
     "apple": {
@@ -2104,17 +2454,22 @@
           "displayPrice": "11,990.00₸"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "129,990.00₸"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "69,990.00₸"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "149,990.00₸"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "129,990.00₸"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:54.367Z",
+      "checkedAt": "2026-12-14T07:26:35.540Z",
       "sourceUrl": "https://apps.apple.com/kz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2128,17 +2483,22 @@
           "displayPrice": "USD 22.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 229.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 129.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 229.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:55.656Z",
+      "checkedAt": "2026-12-14T07:26:47.545Z",
       "sourceUrl": "https://apps.apple.com/la/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2152,17 +2512,22 @@
           "displayPrice": "$20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:55.601Z",
+      "checkedAt": "2026-12-14T07:26:48.997Z",
       "sourceUrl": "https://apps.apple.com/lb/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2176,12 +2541,17 @@
           "displayPrice": "USD 20.00"
         },
         {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
           "plan": "Pro",
           "period": "annual",
           "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:04.429Z",
+      "checkedAt": "2026-12-14T07:27:58.085Z",
       "sourceUrl": "https://apps.apple.com/lc/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2189,7 +2559,7 @@
     "google": {
       "currency": "CHF",
       "range": "CHF 19.00 - CHF 237.50 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:56.461Z",
+      "checkedAt": "2026-12-14T07:26:59.065Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=LI&hl=en"
     }
   },
@@ -2197,7 +2567,7 @@
     "google": {
       "currency": "LKR",
       "range": "LKR 6,075.00 - LKR 75,937.50 per item",
-      "checkedAt": "2026-12-13T17:32:07.806Z",
+      "checkedAt": "2026-12-14T07:28:21.910Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=LK&hl=en"
     },
     "apple": {
@@ -2209,17 +2579,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:07.566Z",
+      "checkedAt": "2026-12-14T07:28:20.187Z",
       "sourceUrl": "https://apps.apple.com/lk/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2233,17 +2608,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:56.059Z",
+      "checkedAt": "2026-12-14T07:26:53.713Z",
       "sourceUrl": "https://apps.apple.com/lr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2251,7 +2631,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:56.772Z",
+      "checkedAt": "2026-12-14T07:26:56.915Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=LT&hl=en"
     },
     "apple": {
@@ -2263,17 +2643,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:56.607Z",
+      "checkedAt": "2026-12-14T07:26:54.727Z",
       "sourceUrl": "https://apps.apple.com/lt/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2281,7 +2666,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:57.479Z",
+      "checkedAt": "2026-12-14T07:26:59.841Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=LU&hl=en"
     },
     "apple": {
@@ -2293,17 +2678,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:57.171Z",
+      "checkedAt": "2026-12-14T07:26:57.174Z",
       "sourceUrl": "https://apps.apple.com/lu/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2311,7 +2701,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:55.564Z",
+      "checkedAt": "2026-12-14T07:26:52.038Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=LV&hl=en"
     },
     "apple": {
@@ -2323,17 +2713,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:55.384Z",
+      "checkedAt": "2026-12-14T07:26:49.123Z",
       "sourceUrl": "https://apps.apple.com/lv/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2347,17 +2742,22 @@
           "displayPrice": "$20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:56.326Z",
+      "checkedAt": "2026-12-14T07:26:56.777Z",
       "sourceUrl": "https://apps.apple.com/ly/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2365,7 +2765,7 @@
     "google": {
       "currency": "MAD",
       "range": "MAD 234.99 - MAD 2,937.38 per item",
-      "checkedAt": "2026-12-13T17:31:59.654Z",
+      "checkedAt": "2026-12-14T07:27:23.701Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=MA&hl=en"
     },
     "apple": {
@@ -2377,17 +2777,22 @@
           "displayPrice": "$20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:59.428Z",
+      "checkedAt": "2026-12-14T07:27:21.530Z",
       "sourceUrl": "https://apps.apple.com/ma/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2395,7 +2800,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:31:59.208Z",
+      "checkedAt": "2026-12-14T07:27:30.888Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=MC&hl=en"
     }
   },
@@ -2409,17 +2814,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:58.779Z",
+      "checkedAt": "2026-12-14T07:27:16.073Z",
       "sourceUrl": "https://apps.apple.com/md/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2433,17 +2843,22 @@
           "displayPrice": "20,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "199,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "119,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "229,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "199,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:59.170Z",
+      "checkedAt": "2026-12-14T07:27:20.257Z",
       "sourceUrl": "https://apps.apple.com/me/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2457,17 +2872,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:56.937Z",
+      "checkedAt": "2026-12-14T07:27:00.096Z",
       "sourceUrl": "https://apps.apple.com/mg/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2481,17 +2901,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:01.268Z",
+      "checkedAt": "2026-12-14T07:27:36.937Z",
       "sourceUrl": "https://apps.apple.com/mk/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2505,17 +2930,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:57.682Z",
+      "checkedAt": "2026-12-14T07:27:06.052Z",
       "sourceUrl": "https://apps.apple.com/ml/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2523,7 +2953,7 @@
     "google": {
       "currency": "MNT",
       "range": "MNT 65,842.00 - MNT 978,725.00 per item",
-      "checkedAt": "2026-12-13T17:31:59.562Z",
+      "checkedAt": "2026-12-14T07:27:26.265Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=MN&hl=en"
     },
     "apple": {
@@ -2535,17 +2965,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:59.263Z",
+      "checkedAt": "2026-12-14T07:27:23.428Z",
       "sourceUrl": "https://apps.apple.com/mn/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2559,17 +2994,22 @@
           "displayPrice": "$20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:58.221Z",
+      "checkedAt": "2026-12-14T07:27:10.246Z",
       "sourceUrl": "https://apps.apple.com/mr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2583,17 +3023,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:57.810Z",
+      "checkedAt": "2026-12-14T07:27:06.382Z",
       "sourceUrl": "https://apps.apple.com/mt/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2607,17 +3052,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:58.417Z",
+      "checkedAt": "2026-12-14T07:27:12.259Z",
       "sourceUrl": "https://apps.apple.com/mu/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2631,17 +3081,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:57.596Z",
+      "checkedAt": "2026-12-14T07:27:03.342Z",
       "sourceUrl": "https://apps.apple.com/mv/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2660,7 +3115,7 @@
           "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:57.013Z",
+      "checkedAt": "2026-12-14T07:27:01.025Z",
       "sourceUrl": "https://apps.apple.com/mw/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2668,7 +3123,7 @@
     "google": {
       "currency": "MXN",
       "range": "MX$399.00 - MX$4,987.50 per item",
-      "checkedAt": "2026-12-13T17:31:58.752Z",
+      "checkedAt": "2026-12-14T07:27:16.547Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=MX&hl=en"
     },
     "apple": {
@@ -2680,17 +3135,22 @@
           "displayPrice": "$399.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$4,999.00"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$2,499.00"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$4,999.00"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$4,999.00"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:58.550Z",
+      "checkedAt": "2026-12-14T07:27:14.338Z",
       "sourceUrl": "https://apps.apple.com/mx/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2698,7 +3158,7 @@
     "google": {
       "currency": "MYR",
       "range": "RM 99.90 - RM 1,248.75 per item",
-      "checkedAt": "2026-12-13T17:31:57.542Z",
+      "checkedAt": "2026-12-14T07:27:09.279Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=MY&hl=en"
     },
     "apple": {
@@ -2710,17 +3170,22 @@
           "displayPrice": "RM99.90"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "RM999.90"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "RM599.90"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "RM1,199.90"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "RM999.90"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:57.342Z",
+      "checkedAt": "2026-12-14T07:27:06.728Z",
       "sourceUrl": "https://apps.apple.com/my/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2734,17 +3199,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:59.720Z",
+      "checkedAt": "2026-12-14T07:27:25.841Z",
       "sourceUrl": "https://apps.apple.com/mz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2758,17 +3228,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:59.917Z",
+      "checkedAt": "2026-12-14T07:27:30.361Z",
       "sourceUrl": "https://apps.apple.com/na/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2782,17 +3257,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:00.793Z",
+      "checkedAt": "2026-12-14T07:27:36.117Z",
       "sourceUrl": "https://apps.apple.com/ne/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2800,7 +3280,7 @@
     "google": {
       "currency": "NGN",
       "range": "₦33,500.00 - ₦418,750.00 per item",
-      "checkedAt": "2026-12-13T17:32:01.398Z",
+      "checkedAt": "2026-12-14T07:27:38.411Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=NG&hl=en"
     },
     "apple": {
@@ -2812,17 +3292,22 @@
           "displayPrice": "₦ 29,900.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "₦ 349,900.00"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "₦ 199,900.00"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "₦ 399,900.00"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "₦ 349,900.00"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:01.186Z",
+      "checkedAt": "2026-12-14T07:27:36.589Z",
       "sourceUrl": "https://apps.apple.com/ng/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2836,17 +3321,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:00.958Z",
+      "checkedAt": "2026-12-14T07:27:34.650Z",
       "sourceUrl": "https://apps.apple.com/ni/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2854,7 +3344,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:32:00.736Z",
+      "checkedAt": "2026-12-14T07:27:34.996Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=NL&hl=en"
     },
     "apple": {
@@ -2866,17 +3356,22 @@
           "displayPrice": "€ 22,00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "€ 249,99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "€ 149,99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "€ 299,99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "€ 249,99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:00.543Z",
+      "checkedAt": "2026-12-14T07:27:33.238Z",
       "sourceUrl": "https://apps.apple.com/nl/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2884,7 +3379,7 @@
     "google": {
       "currency": "NOK",
       "range": "249,00 kr - 3 112,50 kr if billed through Play",
-      "checkedAt": "2026-12-13T17:32:01.799Z",
+      "checkedAt": "2026-12-14T07:27:40.725Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=NO&hl=en"
     },
     "apple": {
@@ -2896,17 +3391,22 @@
           "displayPrice": "249,00 kr"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "2.990,00 kr"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "1.490,00 kr"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "2.990,00 kr"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "2.990,00 kr"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:01.622Z",
+      "checkedAt": "2026-12-14T07:27:39.061Z",
       "sourceUrl": "https://apps.apple.com/no/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2920,17 +3420,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:00.134Z",
+      "checkedAt": "2026-12-14T07:27:32.391Z",
       "sourceUrl": "https://apps.apple.com/np/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2944,17 +3449,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:00.030Z",
+      "checkedAt": "2026-12-14T07:27:29.079Z",
       "sourceUrl": "https://apps.apple.com/nr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2962,7 +3472,7 @@
     "google": {
       "currency": "NZD",
       "range": "$40.00 - $500.00 per item",
-      "checkedAt": "2026-12-13T17:32:00.854Z",
+      "checkedAt": "2026-12-14T07:27:34.697Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=NZ&hl=en"
     },
     "apple": {
@@ -2974,17 +3484,22 @@
           "displayPrice": "$40.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$399.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$229.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$499.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$399.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:00.651Z",
+      "checkedAt": "2026-12-14T07:27:32.962Z",
       "sourceUrl": "https://apps.apple.com/nz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -2992,7 +3507,7 @@
     "google": {
       "currency": "USD",
       "range": "$20.00 - $250.00 per item",
-      "checkedAt": "2026-12-13T17:32:01.892Z",
+      "checkedAt": "2026-12-14T07:27:41.198Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=OM&hl=en"
     },
     "apple": {
@@ -3004,17 +3519,22 @@
           "displayPrice": "$20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:01.678Z",
+      "checkedAt": "2026-12-14T07:27:39.620Z",
       "sourceUrl": "https://apps.apple.com/om/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3022,7 +3542,7 @@
     "google": {
       "currency": "USD",
       "range": "$20.00 - $250.00 per item",
-      "checkedAt": "2026-12-13T17:32:02.663Z",
+      "checkedAt": "2026-12-14T07:27:45.105Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=PA&hl=en"
     },
     "apple": {
@@ -3034,17 +3554,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:02.482Z",
+      "checkedAt": "2026-12-14T07:27:43.282Z",
       "sourceUrl": "https://apps.apple.com/pa/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3052,7 +3577,7 @@
     "google": {
       "currency": "PEN",
       "range": "PEN 79.90 - PEN 998.75 per item",
-      "checkedAt": "2026-12-13T17:32:03.245Z",
+      "checkedAt": "2026-12-14T07:27:49.005Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=PE&hl=en"
     },
     "apple": {
@@ -3064,17 +3589,22 @@
           "displayPrice": "S/ 89.90"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "S/ 999.90"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "S/ 599.90"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "S/ 999.90"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "S/ 999.90"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:02.988Z",
+      "checkedAt": "2026-12-14T07:27:47.156Z",
       "sourceUrl": "https://apps.apple.com/pe/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3088,17 +3618,17 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:02.539Z",
+      "checkedAt": "2026-12-14T07:27:43.902Z",
       "sourceUrl": "https://apps.apple.com/pg/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3106,7 +3636,7 @@
     "google": {
       "currency": "PHP",
       "range": "₱1,300.00 - ₱16,250.00 per item",
-      "checkedAt": "2026-12-13T17:32:03.417Z",
+      "checkedAt": "2026-12-14T07:27:49.382Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=PH&hl=en"
     },
     "apple": {
@@ -3118,17 +3648,22 @@
           "displayPrice": "₱ 1,290.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "₱ 12,990.00"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "₱ 7,990.00"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "₱ 14,990.00"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "₱ 12,990.00"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:03.207Z",
+      "checkedAt": "2026-12-14T07:27:47.639Z",
       "sourceUrl": "https://apps.apple.com/ph/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3136,7 +3671,7 @@
     "google": {
       "currency": "PKR",
       "range": "Rs 4,900.00 - Rs 61,250.00 per item",
-      "checkedAt": "2026-12-13T17:32:02.114Z",
+      "checkedAt": "2026-12-14T07:27:42.252Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=PK&hl=en"
     },
     "apple": {
@@ -3148,17 +3683,22 @@
           "displayPrice": "Rs 4,900.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "Rs 59,900.00"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "Rs 34,900.00"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "Rs 69,900.00"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "Rs 59,900.00"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:01.947Z",
+      "checkedAt": "2026-12-14T07:27:40.752Z",
       "sourceUrl": "https://apps.apple.com/pk/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3166,7 +3706,7 @@
     "google": {
       "currency": "PLN",
       "range": "89,99 PLN - 1.140,00 PLN if billed through Play",
-      "checkedAt": "2026-12-13T17:32:03.564Z",
+      "checkedAt": "2026-12-14T07:27:49.989Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=PL&hl=en"
     },
     "apple": {
@@ -3178,17 +3718,22 @@
           "displayPrice": "99,99 zł"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "999,99 zł"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "599,99 zł"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "999,99 zł"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "999,99 zł"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:03.354Z",
+      "checkedAt": "2026-12-14T07:27:48.240Z",
       "sourceUrl": "https://apps.apple.com/pl/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3196,7 +3741,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:32:03.973Z",
+      "checkedAt": "2026-12-14T07:27:51.013Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=PT&hl=en"
     },
     "apple": {
@@ -3208,17 +3753,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:03.625Z",
+      "checkedAt": "2026-12-14T07:27:48.978Z",
       "sourceUrl": "https://apps.apple.com/pt/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3232,17 +3782,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:02.019Z",
+      "checkedAt": "2026-12-14T07:27:40.477Z",
       "sourceUrl": "https://apps.apple.com/pw/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3250,7 +3805,7 @@
     "google": {
       "currency": "PYG",
       "range": "PYG 150,000 - PYG 1,875,000 per item",
-      "checkedAt": "2026-12-13T17:32:03.016Z",
+      "checkedAt": "2026-12-14T07:27:46.658Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=PY&hl=en"
     },
     "apple": {
@@ -3262,17 +3817,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:02.777Z",
+      "checkedAt": "2026-12-14T07:27:44.307Z",
       "sourceUrl": "https://apps.apple.com/py/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3280,7 +3840,7 @@
     "google": {
       "currency": "QAR",
       "range": "QAR 69.99 - QAR 874.88 per item",
-      "checkedAt": "2026-12-13T17:32:03.894Z",
+      "checkedAt": "2026-12-14T07:27:55.641Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=QA&hl=en"
     },
     "apple": {
@@ -3292,17 +3852,22 @@
           "displayPrice": "QAR 69.99"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "QAR 799.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "QAR 499.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "QAR 999.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "QAR 799.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:03.724Z",
+      "checkedAt": "2026-12-14T07:27:51.097Z",
       "sourceUrl": "https://apps.apple.com/qa/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3310,7 +3875,7 @@
     "google": {
       "currency": "RON",
       "range": "99,99 RON - 1.249,88 RON if billed through Play",
-      "checkedAt": "2026-12-13T17:32:03.935Z",
+      "checkedAt": "2026-12-14T07:27:55.852Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=RO&hl=en"
     },
     "apple": {
@@ -3322,17 +3887,22 @@
           "displayPrice": "99,99 lei"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "1 199,99 lei"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "699,99 lei"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "1 299,99 lei"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "1 199,99 lei"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:03.755Z",
+      "checkedAt": "2026-12-14T07:27:51.466Z",
       "sourceUrl": "https://apps.apple.com/ro/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3340,7 +3910,7 @@
     "google": {
       "currency": "RSD",
       "range": "RSD 2,599.00 - RSD 32,487.50 per item",
-      "checkedAt": "2026-12-13T17:32:05.708Z",
+      "checkedAt": "2026-12-14T07:28:09.041Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=RS&hl=en"
     },
     "apple": {
@@ -3352,17 +3922,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:05.515Z",
+      "checkedAt": "2026-12-14T07:28:07.276Z",
       "sourceUrl": "https://apps.apple.com/rs/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3376,17 +3951,17 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:04.026Z",
+      "checkedAt": "2026-12-14T07:27:52.248Z",
       "sourceUrl": "https://apps.apple.com/rw/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3394,7 +3969,7 @@
     "google": {
       "currency": "SAR",
       "range": "SAR 89.99 - SAR 1,124.88 per item",
-      "checkedAt": "2026-12-13T17:32:05.374Z",
+      "checkedAt": "2026-12-14T07:28:06.428Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SA&hl=en"
     },
     "apple": {
@@ -3406,17 +3981,22 @@
           "displayPrice": "SAR 89.99"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "SAR 999.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "SAR 499.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "SAR 999.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "SAR 999.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:05.191Z",
+      "checkedAt": "2026-12-14T07:28:04.020Z",
       "sourceUrl": "https://apps.apple.com/sa/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3430,17 +4010,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:06.669Z",
+      "checkedAt": "2026-12-14T07:28:15.332Z",
       "sourceUrl": "https://apps.apple.com/sb/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3454,17 +4039,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:05.828Z",
+      "checkedAt": "2026-12-14T07:28:08.408Z",
       "sourceUrl": "https://apps.apple.com/sc/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3472,7 +4062,7 @@
     "google": {
       "currency": "SEK",
       "range": "249,00 kr - 3 112,50 kr if billed through Play",
-      "checkedAt": "2026-12-13T17:32:08.629Z",
+      "checkedAt": "2026-12-14T07:28:27.098Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SE&hl=en"
     },
     "apple": {
@@ -3484,17 +4074,22 @@
           "displayPrice": "249,00 kr"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "2 995,00 kr"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "1 495,00 kr"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "2 995,00 kr"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "2 995,00 kr"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:08.422Z",
+      "checkedAt": "2026-12-14T07:28:23.989Z",
       "sourceUrl": "https://apps.apple.com/se/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3508,23 +4103,28 @@
           "displayPrice": "S$ 29.98"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "S$ 299.98"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "S$ 179.98"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "S$ 349.98"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "S$ 299.98"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:06.139Z",
+      "checkedAt": "2026-12-14T07:28:10.766Z",
       "sourceUrl": "https://apps.apple.com/sg/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "SGD",
       "range": "$29.98 - $374.75 per item",
-      "checkedAt": "2026-12-13T17:32:06.323Z",
+      "checkedAt": "2026-12-14T07:28:13.944Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SG&hl=en"
     }
   },
@@ -3532,7 +4132,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:32:06.555Z",
+      "checkedAt": "2026-12-14T07:28:14.139Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SI&hl=en"
     },
     "apple": {
@@ -3544,17 +4144,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:06.373Z",
+      "checkedAt": "2026-12-14T07:28:12.286Z",
       "sourceUrl": "https://apps.apple.com/si/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3562,7 +4167,7 @@
     "google": {
       "currency": "EUR",
       "range": "€22.00 - €275.00 if billed through Play",
-      "checkedAt": "2026-12-13T17:32:06.232Z",
+      "checkedAt": "2026-12-14T07:28:13.523Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SK&hl=en"
     },
     "apple": {
@@ -3574,17 +4179,22 @@
           "displayPrice": "22,00 €"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 €"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 €"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 €"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 €"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:06.044Z",
+      "checkedAt": "2026-12-14T07:28:10.736Z",
       "sourceUrl": "https://apps.apple.com/sk/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3598,17 +4208,17 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:05.878Z",
+      "checkedAt": "2026-12-14T07:28:09.606Z",
       "sourceUrl": "https://apps.apple.com/sl/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3616,7 +4226,7 @@
     "google": {
       "currency": "EUR",
       "range": "€18.99 - €237.38 if billed through Play",
-      "checkedAt": "2026-12-13T17:32:05.104Z",
+      "checkedAt": "2026-12-14T07:28:05.343Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SM&hl=en"
     }
   },
@@ -3624,7 +4234,7 @@
     "google": {
       "currency": "XOF",
       "range": "F CFA 12,281 - F CFA 153,512 per item",
-      "checkedAt": "2026-12-13T17:32:05.485Z",
+      "checkedAt": "2026-12-14T07:28:08.629Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SN&hl=en"
     },
     "apple": {
@@ -3636,17 +4246,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:05.303Z",
+      "checkedAt": "2026-12-14T07:28:06.981Z",
       "sourceUrl": "https://apps.apple.com/sn/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3663,9 +4278,14 @@
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 129.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:07.732Z",
+      "checkedAt": "2026-12-14T07:28:24.036Z",
       "sourceUrl": "https://apps.apple.com/sr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3697,7 +4317,7 @@
     "google": {
       "currency": "USD",
       "range": "$20.00 - $250.00 per item",
-      "checkedAt": "2026-12-13T17:31:46.897Z",
+      "checkedAt": "2026-12-14T07:25:47.242Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=SV&hl=en"
     },
     "apple": {
@@ -3709,17 +4329,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:46.715Z",
+      "checkedAt": "2026-12-14T07:25:42.970Z",
       "sourceUrl": "https://apps.apple.com/sv/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3733,17 +4358,17 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:47.351Z",
+      "checkedAt": "2026-12-14T07:25:49.803Z",
       "sourceUrl": "https://apps.apple.com/sz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3757,17 +4382,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:31:42.128Z",
+      "checkedAt": "2026-12-14T07:25:13.987Z",
       "sourceUrl": "https://apps.apple.com/td/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3781,23 +4411,28 @@
           "displayPrice": "฿699.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "฿7,990.00"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "฿4,990.00"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "฿9,990.00"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "฿7,990.00"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:09.173Z",
+      "checkedAt": "2026-12-14T07:28:30.531Z",
       "sourceUrl": "https://apps.apple.com/th/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "THB",
       "range": "THB 799.00 - THB 9,987.50 per item",
-      "checkedAt": "2026-12-13T17:32:09.397Z",
+      "checkedAt": "2026-12-14T07:28:36.155Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=TH&hl=en"
     }
   },
@@ -3811,17 +4446,22 @@
           "displayPrice": "USD 22.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 229.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 129.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 229.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:08.529Z",
+      "checkedAt": "2026-12-14T07:28:29.285Z",
       "sourceUrl": "https://apps.apple.com/tj/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3835,17 +4475,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:09.983Z",
+      "checkedAt": "2026-12-14T07:28:39.703Z",
       "sourceUrl": "https://apps.apple.com/tm/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3859,17 +4504,22 @@
           "displayPrice": "$20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:09.766Z",
+      "checkedAt": "2026-12-14T07:28:38.303Z",
       "sourceUrl": "https://apps.apple.com/tn/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3883,7 +4533,7 @@
           "displayPrice": "USD 20.00"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:09.357Z",
+      "checkedAt": "2026-12-14T07:28:36.195Z",
       "sourceUrl": "https://apps.apple.com/to/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3891,7 +4541,7 @@
     "google": {
       "currency": "TRY",
       "range": "TRY 999.99 - TRY 12,999.99 per item",
-      "checkedAt": "2026-12-13T17:32:10.246Z",
+      "checkedAt": "2026-12-14T07:28:41.993Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=TR&hl=en"
     },
     "apple": {
@@ -3903,17 +4553,22 @@
           "displayPrice": "₺999,99"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "₺11.999,99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "₺6.999,99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "₺12.999,99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "₺11.999,99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:09.858Z",
+      "checkedAt": "2026-12-14T07:28:40.254Z",
       "sourceUrl": "https://apps.apple.com/tr/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3927,17 +4582,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:09.615Z",
+      "checkedAt": "2026-12-14T07:28:36.026Z",
       "sourceUrl": "https://apps.apple.com/tt/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -3951,23 +4611,28 @@
           "displayPrice": "$690.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$6,990.00"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$3,990.00"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$7,990.00"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$6,990.00"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:08.129Z",
+      "checkedAt": "2026-12-14T07:28:26.402Z",
       "sourceUrl": "https://apps.apple.com/tw/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "TWD",
       "range": "NT$690.00 - NT$8,625.00 per item",
-      "checkedAt": "2026-12-13T17:32:08.317Z",
+      "checkedAt": "2026-12-14T07:28:28.270Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=TW&hl=en"
     }
   },
@@ -3975,7 +4640,7 @@
     "google": {
       "currency": "TZS",
       "range": "TSh 59,900.00 - TSh 748,750.00 per item",
-      "checkedAt": "2026-12-13T17:32:08.943Z",
+      "checkedAt": "2026-12-14T07:28:33.650Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=TZ&hl=en"
     },
     "apple": {
@@ -3987,17 +4652,22 @@
           "displayPrice": "59,900.00 TZS"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "599,900.00 TZS"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "349,900.00 TZS"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "699,900.00 TZS"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "599,900.00 TZS"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:08.779Z",
+      "checkedAt": "2026-12-14T07:28:30.426Z",
       "sourceUrl": "https://apps.apple.com/tz/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4005,7 +4675,7 @@
     "google": {
       "currency": "UAH",
       "range": "979,99 UAH - 12 249,88 UAH per item",
-      "checkedAt": "2026-12-13T17:32:10.753Z",
+      "checkedAt": "2026-12-14T07:28:47.782Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=UA&hl=en"
     },
     "apple": {
@@ -4017,17 +4687,22 @@
           "displayPrice": "25,00 USD"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "249,99 USD"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "149,99 USD"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "299,99 USD"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "249,99 USD"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:10.532Z",
+      "checkedAt": "2026-12-14T07:28:43.313Z",
       "sourceUrl": "https://apps.apple.com/ua/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4041,17 +4716,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:10.483Z",
+      "checkedAt": "2026-12-14T07:28:42.329Z",
       "sourceUrl": "https://apps.apple.com/ug/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4065,23 +4745,28 @@
           "displayPrice": "$20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "$214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "$124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "$249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "$214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:10.808Z",
+      "checkedAt": "2026-12-14T07:28:47.233Z",
       "sourceUrl": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "USD",
       "range": "$20.00 - $700.00 per item",
-      "checkedAt": "2026-12-13T17:32:10.975Z",
+      "checkedAt": "2026-12-14T07:28:49.560Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=US&hl=en"
     }
   },
@@ -4095,17 +4780,22 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 249.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:11.336Z",
+      "checkedAt": "2026-12-14T07:28:49.324Z",
       "sourceUrl": "https://apps.apple.com/uy/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4119,23 +4809,28 @@
           "displayPrice": "USD 22.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 229.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 129.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 229.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:11.234Z",
+      "checkedAt": "2026-12-14T07:28:49.607Z",
       "sourceUrl": "https://apps.apple.com/uz/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "UZS",
       "range": "UZS 264,000.00 - UZS 3,300,000.00 per item",
-      "checkedAt": "2026-12-13T17:32:11.434Z",
+      "checkedAt": "2026-12-14T07:28:52.581Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=UZ&hl=en"
     }
   },
@@ -4143,7 +4838,7 @@
     "google": {
       "currency": "EUR",
       "range": "€18.99 - €237.38 if billed through Play",
-      "checkedAt": "2026-12-13T17:32:11.782Z",
+      "checkedAt": "2026-12-14T07:28:54.972Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=VA&hl=en"
     }
   },
@@ -4157,17 +4852,17 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:04.379Z",
+      "checkedAt": "2026-12-14T07:27:58.463Z",
       "sourceUrl": "https://apps.apple.com/vc/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4175,7 +4870,7 @@
     "google": {
       "currency": "VND",
       "range": "₫499,000 - ₫6,237,500 per item",
-      "checkedAt": "2026-12-13T17:32:12.205Z",
+      "checkedAt": "2026-12-14T07:28:56.566Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=VN&hl=en"
     },
     "apple": {
@@ -4187,17 +4882,22 @@
           "displayPrice": "599.000đ"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "6.999.000đ"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "3.999.000đ"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "7.999.000đ"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "6.999.000đ"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:11.910Z",
+      "checkedAt": "2026-12-14T07:28:54.637Z",
       "sourceUrl": "https://apps.apple.com/vn/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4211,17 +4911,17 @@
           "displayPrice": "USD 20.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 214.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 124.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 214.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:11.389Z",
+      "checkedAt": "2026-12-14T07:28:52.993Z",
       "sourceUrl": "https://apps.apple.com/vu/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4235,23 +4935,28 @@
           "displayPrice": "R399.99"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "R4,499.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "R2,499.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "R4,999.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "R4,499.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:06.824Z",
+      "checkedAt": "2026-12-14T07:28:15.995Z",
       "sourceUrl": "https://apps.apple.com/za/app/claude-by-anthropic/id6473753684"
     },
     "google": {
       "currency": "ZAR",
       "range": "R 399,99 - R 4 999,88 per item",
-      "checkedAt": "2026-12-13T17:32:07.023Z",
+      "checkedAt": "2026-12-14T07:28:17.684Z",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.anthropic.claude&gl=ZA&hl=en"
     }
   },
@@ -4265,17 +4970,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:11.966Z",
+      "checkedAt": "2026-12-14T07:28:54.678Z",
       "sourceUrl": "https://apps.apple.com/zm/app/claude-by-anthropic/id6473753684"
     }
   },
@@ -4289,17 +4999,22 @@
           "displayPrice": "USD 25.00"
         },
         {
-          "plan": "Pro",
-          "period": "annual",
-          "displayPrice": "USD 249.99"
-        },
-        {
           "plan": "Max",
           "period": "monthly",
           "displayPrice": "USD 149.99"
+        },
+        {
+          "plan": "Ultra",
+          "period": "monthly",
+          "displayPrice": "USD 299.99"
+        },
+        {
+          "plan": "Pro",
+          "period": "annual",
+          "displayPrice": "USD 249.99"
         }
       ],
-      "checkedAt": "2026-12-13T17:32:12.116Z",
+      "checkedAt": "2026-12-14T07:28:56.831Z",
       "sourceUrl": "https://apps.apple.com/zw/app/claude-by-anthropic/id6473753684"
     }
   }
